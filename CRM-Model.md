@@ -7,3 +7,5 @@ This is the data we imported in the previous step:
 This is the model that we want to construct ([larger](images/04-museum-data-crm.png)):
 
 [[images/04-museum-data-crm.png|center|frame|CRM model of museum-data.json]]
+
+The model is the part that sits on top of the worksheet. Notice that in the process we added more columns to record the URIs of the various objects. If you are curious, take a look at the [rdf](https://github.com/InformationIntegrationGroup/karma-step-by-step/blob/master/rdf/museum-data-rdf.txt) file.
