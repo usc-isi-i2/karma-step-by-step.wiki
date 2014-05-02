@@ -19,3 +19,12 @@ Here is what you need to do:
 - Type `return "object/"+getValue("record_ID")+"/identifier"` in the box.
 - Click `Preview results for top 5 rows` to see what your script does in the first five rows.
 
+This script creates a relative URI, i.e., it does not start with `http`. In Karma there is no need to define absolute URIs because you can define the prefix when you load the RDF in your triple store.
+
+The convention I followed here is to use the prefix `object` because our `E42_Identifier` is for an object in the museum collection. Then I appended the value of `record_ID` (this is what `getValue("record_ID")` does), and then I appended the suffix `identifier` to record that this is the URI for the identifier of the object. Later we will define URIs for other features of an object and use different suffixes (you can define URIs in whatever way you want).
+
+If I was doing this for real, I would include additional Python instructions to put everything in lowercase and do other cleanups. I am keeping things simple for the tutorial.
+
+After you click `Save`, your screen should look like this:
+
+[[images/10-record-identifier-uri-column.png|center|frame|New column for URI for E42_Identifier]]
