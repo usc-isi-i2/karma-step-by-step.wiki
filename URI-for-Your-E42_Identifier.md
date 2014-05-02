@@ -28,3 +28,7 @@ If I was doing this for real, I would include additional Python instructions to 
 After you click `Save`, your screen should look like this ([larger](images/10-record-identifier-uri-column.png)):
 
 [[images/10-record-identifier-uri-column.png|center|frame|New column for URI for E42_Identifier]]
+
+Notice that we have a new column called `record_identifier_uri` with our URIs. You can move the mouse over them and a tooltip will show the complete value of the cell.
+
+The next step is to define a new Semantic Type to map our new `record_identifier_uri` column to the `E42_Identifier`.
