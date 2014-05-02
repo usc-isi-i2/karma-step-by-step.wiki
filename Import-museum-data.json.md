@@ -21,3 +21,5 @@ The screen has several parts:
 Scroll to the bottom of the worksheet. You will see `66 additional records, load more...`. Karma is only showing you part of the data on the browser, and you can ask Karma to show you more. However, all the commands you invoke operate on all the data you loaded, even if it is not visible on the screen.
 
 However, if you had a really huge file and only imported a limited number of objects, then your commands operate only in the objects you loaded. To operate on the whole dataset you can use Karma in batch mode (see [the Karma documentation](https://github.com/InformationIntegrationGroup/Web-Karma/wiki/Batch-Mode)).
+
+In the next step we are going to map this file to CIDOC CRM.
