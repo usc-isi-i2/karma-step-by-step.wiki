@@ -25,6 +25,6 @@ The convention I followed here is to use the prefix `object` because our `E42_Id
 
 If I was doing this for real, I would include additional Python instructions to put everything in lowercase and do other cleanups. I am keeping things simple for the tutorial.
 
-After you click `Save`, your screen should look like this:
+After you click `Save`, your screen should look like this ([larger](images/10-record-identifier-uri-column.png)):
 
 [[images/10-record-identifier-uri-column.png|center|frame|New column for URI for E42_Identifier]]
