@@ -9,7 +9,7 @@ Let's get on with it. Click on `record_ID` and select `PyTransform`:
 
 Karma shows a dialog for you to define a Python script to create a new column. 
 It is similar to defining a formula in a spreadsheet, but in Karma the script will apply to all the rows of your worksheet.
-The following screenshot shows the `PyTransform` after I filled it in the way we want:
+The following screenshot shows the `PyTransform` after I filled it in the way we want ([larger](images/09-pytransform.png)):
 
 [[images/09-pytransform.png|center|frame|PyTransform for E42_Identifier]]
 
