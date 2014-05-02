@@ -7,3 +7,5 @@
 [[CRM Model]]
 
 [[First Semantic Type]]
+
+[[URI for Your E42_Identifier]]
