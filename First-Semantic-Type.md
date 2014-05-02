@@ -18,3 +18,6 @@ If all goes well, your screen will look like this ([larger](images/07-e42-label.
 
 [[images/07-e42-label.png|center|frame|E42 Semantic Type]]
 
+If for some reason your Semantic Type dialog didn't contain the correct option, skip this step, and later you will learn how to define your own Semantic Types.
+
+The next step is to define the URI for our `E42_Identifier`
