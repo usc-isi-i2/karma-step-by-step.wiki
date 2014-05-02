@@ -8,6 +8,7 @@ Click on the `record_ID` heading and select `Set Semantic Type`:
 Karma shows you a dialog to define the Semantic Type for `record_ID`
 Karma has a learning module to suggest possible Semantic Types for columns based on Semantic Types that you defined previously (your screen may look different from mine depending on what you did with Karma previously):
 
+([larger](https://github.com/InformationIntegrationGroup/karma-step-by-step/wiki/images/06-semantic-type-dialog.png))
 [[images/06-semantic-type-dialog.png|center|frame|Semantic Type dialog]]
 
 Hopefully, you will get the same dialog as I did, and in mine the first option is correct.
