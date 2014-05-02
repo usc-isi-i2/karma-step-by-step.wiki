@@ -1,10 +1,10 @@
 Click on the `record_identifier_uri` column heading and invoke the `Set Semantic Type` command.
-I get the following screen, where the first suggestion is the correct one:
+I get the following screen, where the first suggestion is the correct one ([larger](images/11-semantic-type-for-record-identifier-uri.png)):
 
 [[images/11-semantic-type-for-record-identifier-uri.png|center|frame|Semantic Type for record_identifier_uri]]
 
 Click on the first checkbox to select `uri of crm:E42_Identifier1` and then click `Save'.
-Your screen should now look like this:
+Your screen should now look like this ([larger](images/12-e42-identifier-complete.png)):
 
 [[images/12-e42-identifier-complete.png|center|frame|E42_Identifier complete]]
 
