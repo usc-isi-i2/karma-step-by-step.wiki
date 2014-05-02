@@ -31,4 +31,6 @@ After you click `Save`, your screen should look like this ([larger](images/10-re
 
 Notice that we have a new column called `record_identifier_uri` with our URIs. You can move the mouse over them and a tooltip will show the complete value of the cell.
 
+Aside: suppose you have no idea how to concatenate strings in Python. Type `python concatenate strings` in Google: the top 3 hits are good tutorials on how to do it. For me, stackoverflow.com always has a good easy to understand answer.
+
 The next step is to define a new Semantic Type to map our new `record_identifier_uri` column to the `E42_Identifier`.
