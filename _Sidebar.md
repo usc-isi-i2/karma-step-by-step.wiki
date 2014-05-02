@@ -1,6 +1,5 @@
-[[Before You Start]]
-
-[[Launch Karma]]
+1. [[Before You Start]]
+1. [[Launch Karma]]
 
 [[Import museum-data.json]]
 
