@@ -2,4 +2,4 @@
 
 [[Launch Karma]]
 
-[[Import `museum-data.json`]]
+[[Import museum-data.json]]
