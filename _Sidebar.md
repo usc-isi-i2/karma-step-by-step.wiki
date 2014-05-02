@@ -1,12 +1,8 @@
 1. [[Before You Start]]
 1. [[Launch Karma]]
-
-[[Import museum-data.json]]
-
-[[CRM Model]]
-
-[[First Semantic Type]]
-
-[[URI for Your E42_Identifier]]
-
-[[Second Semantic Type]]
+1. [[Import museum-data.json]]
+1. [[CRM Model]]
+1. [[First Semantic Type]]
+1. [[URI for Your E42_Identifier]]
+1. [[Second Semantic Type]]
+1. [[Saving Your Work]]
