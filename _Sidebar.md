@@ -9,3 +9,5 @@
 [[First Semantic Type]]
 
 [[URI for Your E42_Identifier]]
+
+[[Second Semantic Type]]
