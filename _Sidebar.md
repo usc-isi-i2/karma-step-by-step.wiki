@@ -5,3 +5,5 @@
 [[Import museum-data.json]]
 
 [[CRM Model]]
+
+[[First Semantic Type]]
