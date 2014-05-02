@@ -2,6 +2,6 @@ Go to your terminal/command prompt and launch the Karma application [instruction
 
 If all goes well, your screen should look like this:
 
-[[images/01-karma-start.png|center|frame|Import a table]]
+[[images/01-karma-start.png|center|frame|Karma home screen]]
 
-Now you are ready to load a dataset.
+Now you are ready to import a dataset.
