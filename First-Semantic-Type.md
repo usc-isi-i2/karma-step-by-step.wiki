@@ -14,7 +14,7 @@ Hopefully, you will get the same dialog as I did, and in mine the first option i
 We want to map the `record_ID` column to the `rdfs:label` of a `crm:E42_Identifier`.
 This means that, for example, the value in the first cell `siris_arc_20944` is the label of an identifier object. So, click on the first checkbox and and then click `Save`.
 
-If all goes well, your screen will look like this:
+If all goes well, your screen will look like this ([larger](images/07-e42-label.png)):
 
 [[images/07-e42-label.png|center|frame|E42 Semantic Type]]
 
