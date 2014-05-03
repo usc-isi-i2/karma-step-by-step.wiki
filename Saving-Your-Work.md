@@ -10,7 +10,7 @@ Click on the name of your source to invoke the `Publish Model` command:
 The output of `Publish Model` is a link to and "R2RML Model" file (see [R2RML W3C standard](http://www.w3.org/TR/r2rml/)). In the Karma screen, it will be shown as shown before.
 It is good practice to click on the link to download the file and then save it somewhere.
 
-_Aside_ the R2RML model is an RDF file in turtle format. I usually store it as a `.txt` file so that my computer can open it more easily.
+_Aside:_ the R2RML model is an RDF file in turtle format. I usually store it as a `.txt` file so that my computer can open it more easily.
 
 [[images/14-r2rml-link.png|center|frame|R2RML link]]
 
