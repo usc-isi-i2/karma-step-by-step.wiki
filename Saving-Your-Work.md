@@ -7,6 +7,10 @@ Click on the name of your source to invoke the `Publish Model` command:
 
 [[images/13-publish-model.gif|center|frame|Publish Model command]]
 
+The output of `Publish Model` is an "R2RML" file (see [R2RML W3C standard](http://www.w3.org/TR/r2rml/)). In the Karma screen, it will be shown as follows:
+
+[[images/14-r2rml-link.png|center|frame|R2RML link]]
+
 ### PyTransforms
 #### _record_identifier_uri_
 From column: _doc / descriptiveNonRepeating / record_ID_
@@ -25,4 +29,3 @@ return "object/"+getValue("record_ID")+"/identifier"
 ### Links
 | From | Property | To |
 |  --- | -------- | ---|
-
