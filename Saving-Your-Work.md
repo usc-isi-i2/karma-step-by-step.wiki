@@ -1,3 +1,12 @@
+The command to save your work is called `Publish Model`.
+This command stores all the commands that you invoked to define the mapping of your data to your ontology. 
+We call it `Publish Model` because we think of the mapping as a model of your data.
+The output of `Publish Model` is a file that you can use later to rebuild the mapping of a source or to apply the mapping to a new source.
+
+Click on the name of your source to invoke the `Publish Model` command:
+
+[[images/13-publish-model-menu.png|center|frame|Publish Model command]]
+
 ### PyTransforms
 #### _record_identifier_uri_
 From column: _doc / descriptiveNonRepeating / record_ID_
