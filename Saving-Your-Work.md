@@ -5,7 +5,7 @@ The output of `Publish Model` is a file that you can use later to rebuild the ma
 
 Click on the name of your source to invoke the `Publish Model` command:
 
-[[images/13-publish-model.png|center|frame|Publish Model command]]
+[[images/13-publish-model-broken.png|center|frame|Publish Model command]]
 
 ### PyTransforms
 #### _record_identifier_uri_
