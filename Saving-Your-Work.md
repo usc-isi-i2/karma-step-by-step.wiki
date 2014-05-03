@@ -17,7 +17,3 @@ return "object/"+getValue("record_ID")+"/identifier"
 | From | Property | To |
 |  --- | -------- | ---|
 
-
-### Links
-| From | Property | To |
-|  --- | -------- | ---|
