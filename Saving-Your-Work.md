@@ -1,5 +1,6 @@
 ### PyTransforms
 #### _record_identifier_uri_
+_From column:_doc --> descriptiveNonRepeating --> record_ID
 >``` python
 return "object/"+getValue("record_ID")+"/identifier"
 ```
