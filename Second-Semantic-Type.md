@@ -1,3 +1,4 @@
+Now that we have our new column `record_identifier_uri`, we are going to specify that it represents the URI for our `E42_Identifier`.
 Click on the `record_identifier_uri` column heading and invoke the `Set Semantic Type` command.
 I get the following screen, where the first suggestion is the correct one ([larger](images/11-semantic-type-for-record-identifier-uri.png)):
 
