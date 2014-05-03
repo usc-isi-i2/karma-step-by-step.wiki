@@ -1,9 +1,8 @@
 
-
 ## museum-data.json
 
 ### PyTransforms
-**doc --> descriptiveNonRepeating --> record_ID**
+**doc \2022 descriptiveNonRepeating --> record_ID**
 ``` python
 return "object/"+getValue("record_ID")+"/identifier"
 ```
