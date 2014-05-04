@@ -28,11 +28,5 @@ When you click `Publish` two actions will happen.
 [[images/17-rdf-link.png|center|frame|Publish RDF command]]
 2. Karma will load the data in the triple store according to the setting you provided.
 You can access the triple store by clicking on the `OpenRDF` link in the top right corner of the Karma screen.
-You will get a new browser window showing the OpenRDF workbench. 
-Mine looks like the screenshot below. Yours is probably simpler:
 
-[[images/18-openrdf.gif|center|frame|OpenRDF]]
-
-[[images/19-karmadata.gif|center|frame|OpenRDF]]
-
-[[images/20-excom-context.gif|center|frame|OpenRDF]]
+The next page (OpenRDF Triple Store)[OpenRDF-Triple-Store] has a small introduction to OpenRDF. If you are curious about it, take a look, otherwise, take a break and then proceed to the next module  where we explore additional Karma features.
