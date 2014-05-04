@@ -10,6 +10,7 @@
 1. [[Save Your Work]]
 1. [[Publish RDF]]
 1. [[OpenRDF Triple Store]]
-
+<br>
 **Richer Mappings**
+<br>
 1. [[Restarting Karma]]
