@@ -11,7 +11,16 @@ Click on the heading for the `record_ID` column, and then select the `PyTransfor
 
 [[images/25-pytransform-record-uri.gif|center|frame|]]
 
+You need to specify the name of the new column and the Python script:
+- Use `record_uri` for the new column, and this column will be the URI for records. `object_uri` would also be an appropriate name. 
+- The Python code is `return "object/"+getValue("record_ID")`
 
+Contrast this URI with the URI for identifiers:
+- Sample URI of records: `object/siris_arc_209447`
+- Sample URI of identifiers: `object/siris_arc_209447/identifier`
+
+You see the scheme. It is good practice to follow a systematic scheme like this one.
+In a later step you will see how we define the URI for title objects.
 
 ([larger](images/26-record-uri.gif)):
 
@@ -37,6 +46,3 @@ Click on the heading for the `record_ID` column, and then select the `PyTransfor
 [[images/.gif|center|frame|]]
 
 
-record_uri
-
-return "object/"+getValue("record_ID")
