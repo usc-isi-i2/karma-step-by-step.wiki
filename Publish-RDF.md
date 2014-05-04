@@ -3,12 +3,12 @@ You can invoke the `Publish RDF` command at any time to take a look at the RDF t
 `Publish RDF` will produce RDF for all the data you imported to your worksheet, even if it is not visible on the screen. 
 If you have a very large data source you can import part of it into your worksheet to help you define the mapping and when you are finished, you can apply the mapping in batch/offline mode to the whole dataset (see [batch mode](https://github.com/InformationIntegrationGroup/Web-Karma/wiki/Batch-Mode) in the Karma documentation).
 
-Click on the name of your source to invoke the `Publish RDF` command ([larger](https://github.com/InformationIntegrationGroup/karma-step-by-step/wiki/images/15-publish-rdf-menu.gif)):
+:arrow_down: Click on the name of your source to invoke the `Publish RDF` command ([larger](https://github.com/InformationIntegrationGroup/karma-step-by-step/wiki/images/15-publish-rdf-menu.gif)):
 
 [[images/15-publish-rdf-menu.gif|center|frame|Publish RDF command]]
 
 When you invoke the `Publish RDF` command, Karma shows a dialogue that allows you to load the generated RDF directly in a triple store.
-If you only care about the raw RDF file, don't worry about the arguments and click `Publish`. 
+If you only care about the raw RDF file, don't worry about the arguments and :arrow_down: click `Publish`. 
 
 [[images/16-publish-rdf-dialog.gif|center|frame|Publish RDF command]]
 
@@ -23,7 +23,7 @@ Karma comes with a built-in [OpenRDF Sesame](http://www.openrdf.org/) triple sto
 - The next options are self explanatory: you can replace the old data in the context with the data you are about to publish, or you can add to it.
 - **Add Inverse Properties** ignore this option as we are deprecating support for it.
 
-When you click `Publish` two actions will happen.
+When you :arrow_down: click `Publish` two actions will happen.
 
 1. Karma will show a link to your RDF file as shown below. You can click it to download the RDF file and save it wherever you want.
 [[images/17-rdf-link.png|center|frame|Publish RDF command]]
