@@ -1,5 +1,5 @@
 Clicking on the `OpenRDF` link in the top right corner of the Karma screen opens a new browser window showing the OpenRDF workbench. 
-Mine looks like the screenshot below. Yours is probably simpler:
+Mine looks like the screenshot below. Yours is probably simpler ([larger](images/19-karmadata.gif)):
 
 [[images/18-openrdf.gif|center|frame|OpenRDF]]
 
@@ -11,6 +11,7 @@ In addition to the `SYSTEM` repository there are two repositories that Karma use
 - `karma_data` where Karma stores the RDF that Karma produces when you use the `Publish RDF` command.
 We will explore this repository in more detail below.
 
+Click on the `karma_data` link to tell OpenRDF to activate the `karma_data` repository. Notice that the URL  changes to select the repository ([larger](20-excom-context.gif)).
 [[images/19-karmadata.gif|center|frame|OpenRDF]]
 
 [[images/20-excom-context.gif|center|frame|OpenRDF]]
