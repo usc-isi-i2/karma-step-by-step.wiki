@@ -18,5 +18,9 @@ Here are the arguments to the `Publish RDF` command:
 - **RDF Prefix** is the prefix we want to use for our URIs. You can use whatever prefix you want; I chose `ex`.
 - **SPARQL End Point** is the URL for a SPQRQL endpoint where you want to load your RDF. 
 Karma comes with a built-in [OpenRDF Sesame](http://www.openrdf.org/) triple store, and in this tutorial we will use this triple store, so don't change the default. You can use other triple stores as long as they support the [Sesame REST Api](http://openrdf.callimachus.net/sesame/2.7/docs/system.docbook?view#The_Sesame_REST_HTTP_Protocol).
+- **Use existing context** allows you to partition your triple store repository in different contexts (also known as graphs). You can choose an existing context, or create a new one. In this tutorial you will create a new context for your data.
+- **Create new context** is where you type in an identifier for your new context. The identifier has to be a URI. You can use whatever URI you want. I chose `http://ex.com/museum-data_json`.
+- The next options are self explanatory: you can replace the old data in the context with the data you are about to publish, or you can add to it.
+- **Add Inverse Properties** ignore this option as we are deprecating support for it.
 
 [[images/17-rdf-link.png|center|frame|Publish RDF command]]
