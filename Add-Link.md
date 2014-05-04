@@ -65,5 +65,7 @@ If you want them gone, you have to click on them and delete them.
 
 _Aside 1:_ the CRM ontology uses convenient codes such as `E22_` and `P130_` as prefixes to the classes and properties. When the context is clear, I will use these prefixes instead of the full, longer names.
 
-_Aside 2:_ Karma adds a suffix to classes and properties, e.g., `E42_Identifier**1**`
+_Aside 2:_ Karma adds a number suffix to classes and properties, e.g., `E22_Man-Made_Object1` instead of just `E22_Man-Made_Object`.
+These suffixes allow you to add more than one copy of a class to the model, so you can have `E22_Man-Made_Object1` and `E22_Man-Made_Object2` if your source had information about artwork and other artworks related to it.
+
 Let's take a small detour to fix the layout so that the two arrows from `E22_` don't overlap.
