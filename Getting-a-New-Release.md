@@ -58,4 +58,4 @@ It takes a little while and when `mvn clean install` completes, your screen shou
 szeke:Web-Karma szekely> 
 ```
 
-You should see `BUILD SUCCESS`. If you don't, something went wrong. Contact us by opening an issue in the Karma issue tracker at [https://github.com/InformationIntegrationGroup/Web-Karma/issues]
+You should see `BUILD SUCCESS`. If you don't, something went wrong. Contact us by opening an issue in the Karma issue tracker at [[https://github.com/InformationIntegrationGroup/Web-Karma/issues]]
