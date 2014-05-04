@@ -19,3 +19,5 @@
 
 **Richer Mappings**
 
+1. [[URI for E22_Man-Made_Object]]
+2. [[Add Link]]
