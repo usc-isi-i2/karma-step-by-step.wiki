@@ -58,8 +58,10 @@ When you release the mouse, the columns appear in the new order
 
 [[images/39-organize-columns-2.gif|center|frame|]]
 
-
-
+:arrow_down: Click `Save` to apply the changes to your worksheet
 ([larger](images/40-e22-model-completed.gif)):
 
 [[images/40-e22-model-completed.gif|center|frame|]]
+
+Now the display is neatly organized. 
+The next step is to map the `title` column.
