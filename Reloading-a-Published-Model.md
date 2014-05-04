@@ -17,6 +17,6 @@ Click on the worksheet title, and select `Apply R2RML Model` from the menu ([lar
 
 Find the mapping/model file you saved in the [[Save-Your-Work]] step.
 In case you cannot find it, we put a copy of this file in the `models` folder of the tutorial: open `museum-data-model.txt`.
-Karma will re-apply all the commands that build the mapping/model, and if all goes well, your screen should look like this ([larger]())
+Karma will re-apply all the commands that build the mapping/model, and if all goes well, your screen should look like this ([larger](images/24-restored-model.gif))
 
-[[images/23-apply-r2rml-model.gif|center|frame|Apply R2RML Model]]
+[[images/24-restored-model.gif|center|frame|Restored Model]]
