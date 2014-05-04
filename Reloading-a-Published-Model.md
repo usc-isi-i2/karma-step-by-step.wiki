@@ -6,6 +6,6 @@ Typically, when we update the Karma master version, we bump up the version numbe
 When you have questions for us, please let us know what version you are running. We may have already fixed your problem in a more recent release.
 
 Let's get back to the tutorial. 
-Click `Import`, select `From File` and open the `museum-data.json` file from the `datasets` folder ([larger]()):
+Click `Import`, select `From File` and open the `museum-data.json` file from the `datasets` folder ([larger](images/22-museum-data.gif)):
 
-[[images/22-museum-data.png|center|frame|museum-data.json screen]]
+[[images/22-museum-data.gif|center|frame|museum-data.json screen]]
