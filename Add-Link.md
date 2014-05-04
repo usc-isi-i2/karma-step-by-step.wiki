@@ -1,5 +1,10 @@
 
 
+([larger](images/29-add-outgoing-link-0-menu.gif)):
+
+[[images/29-add-outgoing-link-0-menu.gif|center|frame|]]
+
+
 ([larger](images/29-add-outgoing-link-1.gif)):
 
 [[images/29-add-outgoing-link-1.gif|center|frame|]]
