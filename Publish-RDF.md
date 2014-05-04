@@ -5,5 +5,5 @@ If you have a very large data source you can import part of it into your workshe
 
 Click on the name of your source to invoke the `Publish RDF` command ():
 
-[[images/15-publish-rdf-menu.png|center|frame|Publish RDF command]]
+[[images/15-publish-rdf-menu.gif|center|frame|Publish RDF command]]
 
