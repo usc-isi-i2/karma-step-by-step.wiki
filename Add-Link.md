@@ -62,3 +62,8 @@ In contrast, the `P130_` link that Karma had added by default was in black.
 Note that after you added your `P1` link, Karma removed the `P130_` link it had added because it is no longer needed to connect the `E22_` and `E42_` classes.
 Karma will never remove blue links automatically because those are the links you added.
 If you want them gone, you have to click on them and delete them.
+
+_Aside 1:_ the CRM ontology uses convenient codes such as `E22_` and `P130_` as prefixes to the classes and properties. When the context is clear, I will use these prefixes instead of the full, longer names.
+
+_Aside 2:_ Karma adds a suffix to classes and properties, e.g., `E42_Identifier**1**`
+Let's take a small detour to fix the layout so that the two arrows from `E22_` don't overlap.
