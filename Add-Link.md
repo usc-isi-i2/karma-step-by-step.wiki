@@ -9,12 +9,12 @@ Let's use the second option.
 :arrow_down: Click on `E22_Man-Made_Object` and select `Add Outgoing Link` 
 ([larger](images/29-add-outgoing-link-0-menu.gif)):
 
-[[images/29-add-outgoing-link-0-menu.gif|center|frame|]]
+[[images/29-add-outgoing-link-0-menu.gif|center|frame|Add Outgoing Link]]
 
 Karma shows a dialog to specify an outgoing link from `E22_Man-Made_Object`
 ([larger](images/29-add-outgoing-link-1.gif)):
 
-[[images/29-add-outgoing-link-1.gif|center|frame|]]
+[[images/29-add-outgoing-link-1.gif|center|frame|Add Outgoing Link dialog]]
 
 We are starting from `E22_Man-Made_Object`.
 In the left part of the dialog you specify the target (`To Class`) of the link, and on the right part you specify the `Property` you want to use.
@@ -36,7 +36,7 @@ When a property is missing a domain or range declaration it will appear in this 
 For our dataset, we want the link to go to `E42_Identifier`, so :arrow_down: click on it
 ([larger](images/30-add-outgoing-link-2.gif)):
 
-[[images/30-add-outgoing-link-2.gif|center|frame|]]
+[[images/30-add-outgoing-link-2.gif|center|frame|Add Outgoing Link dialog]]
 
 After you select `E42_Identifier`, the list in `Compatible Properties` shrinks to include only the properties compatible with `E22_Man-Made_Object` and `E42_Identifier`.
 The first property, `crm:P1_is_identified_by` is the property we want, so :arrow_down: click on it.
@@ -49,12 +49,12 @@ It is pretty handy to look for properties and classes in large ontologies.
 When you are done experimenting with the type-in box, make sure you select `crm:P1_is_identified_by` and then click :arrow_down: `Save` to add your outgoing link
 ([larger](images/31-add-outgoing-link-3.gif)):
 
-[[images/31-add-outgoing-link-3.gif|center|frame|]]
+[[images/31-add-outgoing-link-3.gif|center|frame|Add Outgoing Link dialog]]
 
 After you click `Save`, Karma adds the `crm:P1_is_identified_by` to your model
 ([larger](images/32-e22-man-made-object-correct.gif)):
 
-[[images/32-e22-man-made-object-correct.gif|center|frame|]]
+[[images/32-e22-man-made-object-correct.gif|center|frame|Model with P1_is_identified_by]]
 
 The `E22` class is now at the top because Karma prefers to show the model with the arrows going down.
 The link **you** just added is in blue to indicate that **you added it explicitly**.
