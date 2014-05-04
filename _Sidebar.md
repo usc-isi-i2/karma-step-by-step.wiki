@@ -15,6 +15,7 @@
 
 1. [[Getting a New Release]]
 1. [[Restarting Karma]]
+1. [[Reloading a Published Model]]
 
 **Richer Mappings**
 
