@@ -3,12 +3,12 @@ This command stores all the commands that you invoked to define the mapping of y
 We call it `Publish Model` because we think of the mapping as a model of your data.
 The output of `Publish Model` is a file that you can use later to rebuild the mapping of a source or to apply the mapping to a new source.
 
-Click on the name of your source to invoke the `Publish Model` command ([larger](https://github.com/InformationIntegrationGroup/karma-step-by-step/wiki/images/13-publish-model.gif)):
+:arrow_down: Click on the name of your source to invoke the `Publish Model` command ([larger](https://github.com/InformationIntegrationGroup/karma-step-by-step/wiki/images/13-publish-model.gif)):
 
 [[images/13-publish-model.gif|center|frame|Publish Model command]]
 
 The output of `Publish Model` is a link to and "R2RML Model" file (see [R2RML W3C standard](http://www.w3.org/TR/r2rml/)). In the Karma screen, it will be shown as shown before.
-It is good practice to click on the link to download the file and then save it somewhere.
+It is good practice to :arrow_down: click on the link to download the file and then save it somewhere.
 
 [[images/14-r2rml-link.png|center|frame|R2RML link]]
 
