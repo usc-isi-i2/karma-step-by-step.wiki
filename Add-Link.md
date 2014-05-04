@@ -51,7 +51,13 @@ When you are done experimenting with the type-in box, make sure you select `crm:
 
 [[images/31-add-outgoing-link-3.gif|center|frame|]]
 
-
+After you clicked `Save`, Karma adds the `crm:P1_is_identified_by` to your model.
+The `E22` class is now at the top because Karma prefers to show the model with the arrows going down.
+The link **you** just added is in blue to indicate that **you added it explicitly**.
+In contrast, the `P130` link that Karma had added by default was in black.
+Note that after you added your `P1` link, Karma removed the `P130` link it had added because it is no longer needed to connect the `E22` and `E42` classes.
+Karma will never remove blue links automatically because those are the links you added.
+If you want them gone, you have to click on them and delete them
 ([larger](images/32-e22-man-made-object-correct.gif)):
 
 [[images/32-e22-man-made-object-correct.gif|center|frame|]]
