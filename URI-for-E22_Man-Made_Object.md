@@ -1,7 +1,6 @@
-
 ([larger](images/25-pytransform-record-uri.gif)):
 
-[[25-pytransform-record-uri.gif|center|frame|]]
+[[images/25-pytransform-record-uri.gif|center|frame|]]
 
 
 
