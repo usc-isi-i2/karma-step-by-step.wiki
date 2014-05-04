@@ -29,4 +29,4 @@ When you click `Publish` two actions will happen.
 2. Karma will load the data in the triple store according to the setting you provided.
 You can access the triple store by clicking on the `OpenRDF` link in the top right corner of the Karma screen.
 
-The next page (OpenRDF Triple Store)[OpenRDF-Triple-Store] has a small introduction to OpenRDF. If you are curious about it, take a look, otherwise, take a break and then proceed to the next module  where we explore additional Karma features.
+The next page [OpenRDF Triple Store](OpenRDF-Triple-Store) has a small introduction to OpenRDF. If you are curious about it, take a look, otherwise, take a break and then proceed to the next module  where we explore additional Karma features.
