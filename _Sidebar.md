@@ -13,7 +13,7 @@
 
 **Updating Karma**
 
-1. [[Getting a New Relase]]
+1. [[Getting a New Release]]
 
 **Richer Mappings**
 
