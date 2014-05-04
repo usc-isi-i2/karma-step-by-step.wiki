@@ -1,6 +1,7 @@
-Karma suggested `E42_Identifier` with `E22_Man-Made_Object` using the `P130_shows_features_of` property.
+Karma suggested connecting `E42_Identifier` with `E22_Man-Made_Object` using the `P130_shows_features_of` property.
 We want to replace this property by one that goes **from**  `E22_Man-Made_Object` **to** `E42_Identifier`.
 In Karma you do this by adding a new link, and you have two choices:
+
 1. Add an incoming link to `E42_Identifier`.
 1. Add an outgoing link from `E22_Man-Made_Object`.
 
@@ -10,11 +11,23 @@ Let's use the second option.
 
 [[images/29-add-outgoing-link-0-menu.gif|center|frame|]]
 
-
+Karma shows a dialog to specify an outgoing link from `E22_Man-Made_Object`
 ([larger](images/29-add-outgoing-link-1.gif)):
 
 [[images/29-add-outgoing-link-1.gif|center|frame|]]
 
+We are starting from `E22_Man-Made_Object`.
+In the left part of the dialog you specify the target (`To Class`) of the link, and on the right part you specify the `Property` you want to use.
+
+Let's look at `To Class`. 
+You see two panels on the screen:
+
+1. `Classes in Model` shows the classes that already exist on your screen.
+If the target of our link is already in the model, you can select it from this panel.
+1. `All Classes` shows all the classes in the ontologies you loaded in Karma.
+When you select a class from this list, Karma will add a new class to your model.
+
+In our case, 
 
 ([larger](images/30-add-outgoing-link-2.gif)):
 
