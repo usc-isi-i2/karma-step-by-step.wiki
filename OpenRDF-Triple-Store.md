@@ -23,4 +23,4 @@ OpenRDF will show the RDF in this context ([larger](https://github.com/Informati
 [[images/20-excom-context.gif|center|frame|OpenRDF]]
 
 You will see the "identifier" triples that Karma produces from the mapping you defined earlier.
-You can click around to browse the data, and you can also test some SPARQL queries.
+You can click around to browse the data, and you can also test SPARQL queries.
