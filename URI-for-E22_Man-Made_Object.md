@@ -6,7 +6,7 @@ We could first add `crm:E22_Man-Made_Object` to the model and then define a URI 
 Here we will do it the other way around, first specify the URI and then adjust the model.
 
 To define the URI, we will use the `Pytransform` command on the `record_URI` column.
-Click on the heading for the `record_ID` column, and then select the `PyTransform` command
+:arrow_down: Click on the heading for the `record_ID` column, and then select the `PyTransform` command
 ([larger](images/25-pytransform-record-uri.gif)):
 
 [[images/25-pytransform-record-uri.gif|center|frame|PyTransform for record_uri]]
@@ -22,7 +22,7 @@ Contrast the URI for records with the URI for identifiers:
 You see the scheme. It is good practice to follow a systematic scheme like this one.
 In a later step you will see how we define the URI for title objects.
 
-Click `Save` in the `PyTransform` screen to apply the transformation. 
+:arrow_down: Click `Save` in the `PyTransform` screen to apply the transformation. 
 Your screen will have the new `record_uri` column as the second column
 ([larger](images/26-record-uri.gif)):
 
