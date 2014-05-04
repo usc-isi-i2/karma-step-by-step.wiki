@@ -1,5 +1,5 @@
 Restarting Karma is easy. We covered that in [[Launch-Karma]]:
 ```
-cd karma-web
-mvn jetty:run
+szeke:Web-Karma szekely> cd karma-web/
+szeke:karma-web szekely> mvn jetty:run
 ```
