@@ -13,4 +13,5 @@
 
 **Richer Mappings**
 
+1. [[Updating Karma]]
 1. [[Restarting Karma]]
