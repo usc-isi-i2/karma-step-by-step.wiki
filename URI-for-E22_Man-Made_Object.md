@@ -9,7 +9,7 @@ To define the URI, we will use the `Pytransform` command on the `record_URI` col
 Click on the heading for the `record_ID` column, and then select the `PyTransform` command
 ([larger](images/25-pytransform-record-uri.gif)):
 
-[[images/25-pytransform-record-uri.gif|center|frame|]]
+[[images/25-pytransform-record-uri.gif|center|frame|PyTransform for record_uri]]
 
 You need to specify the name of the new column and the Python script:
 - Use `record_uri` for the new column, as this column will hold the URI for records. `object_uri` would also be an appropriate name. 
@@ -26,7 +26,7 @@ Click `Save` in the `PyTransform` screen to apply the transformation.
 Your screen will have the new `record_uri` column as the second column.
 ([larger](images/26-record-uri.gif)):
 
-[[images/26-record-uri.gif|center|frame|]]
+[[images/26-record-uri.gif|center|frame|record_uri added to the worksheet]]
 
 _Aside: _ on my screen I clicked on the cell in the second row. Karma shows me a box to edit the value, and in case the value is too long to view in the cells I would be able to see the whole value in the popup box.
 
