@@ -24,9 +24,10 @@ Karma comes with a built-in [OpenRDF Sesame](http://www.openrdf.org/) triple sto
 - **Add Inverse Properties** ignore this option as we are deprecating support for it.
 
 When you click `Publish` two actions will happen.
+
 1. Karma will show a link to your RDF file as shown below. You can click it to download the RDF file and save it wherever you want.
 [[images/17-rdf-link.png|center|frame|Publish RDF command]]
-2. Karma will load the data in the triple store according to the setting you provided.
+1. Karma will load the data in the triple store according to the setting you provided.
 You can access the triple store by clicking on the `OpenRDF` link in the top right corner of the Karma screen.
 
 The next page [OpenRDF Triple Store](OpenRDF-Triple-Store) has a small introduction to OpenRDF. If you are curious about it, take a look, otherwise, take a break and then proceed to the next module  where we explore additional Karma features.
