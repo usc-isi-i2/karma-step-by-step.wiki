@@ -23,7 +23,7 @@ You see the scheme. It is good practice to follow a systematic scheme like this 
 In a later step you will see how we define the URI for title objects.
 
 Click `Save` in the `PyTransform` screen to apply the transformation. 
-Your screen will have the new `record_uri` column as the second column.
+Your screen will have the new `record_uri` column as the second column
 ([larger](images/26-record-uri.gif)):
 
 [[images/26-record-uri.gif|center|frame|record_uri added to the worksheet]]
