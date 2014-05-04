@@ -39,7 +39,11 @@ For our dataset, we want the link to go to `E42_Identifier`, so :arrow_down: cli
 [[images/30-add-outgoing-link-2.gif|center|frame|]]
 
 After you select `E42_Identifier`, the list in `Compatible Properties` shrinks to include only the properties compatible with `E22_Man-Made_Object` and `E42_Identifier`.
-The first property, `crm:P1_is_identified_by` is the property we want, so :arrow_down: click on it:
+The first property, `crm:P1_is_identified_by` is the property we want, so :arrow_down: click on it.
+You can also type in the boxes and Karma uses auto-completion to filter down the lists as you type.
+Give it a try: you can put your cursor in the `Property` type-in box, erase what's there and start typing.
+Try typing `p1`, and also try `id`.
+It is pretty handy to look for properties and classes in large ontologies.
 ([larger](images/31-add-outgoing-link-3.gif)):
 
 [[images/31-add-outgoing-link-3.gif|center|frame|]]
