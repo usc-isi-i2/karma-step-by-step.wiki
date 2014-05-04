@@ -1,5 +1,5 @@
 **Getting Started**
-<br>
+
 1. [[Before You Start]]
 1. [[Launch Karma]]
 1. [[Import museum-data.json]]
@@ -10,7 +10,7 @@
 1. [[Save Your Work]]
 1. [[Publish RDF]]
 1. [[OpenRDF Triple Store]]
-<br>
+
 **Richer Mappings**
-<br>
-1. [[Restarting Karma]]
+
+10. [[Restarting Karma]]
