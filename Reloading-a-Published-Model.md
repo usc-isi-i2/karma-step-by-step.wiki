@@ -1,3 +1,11 @@
-In the previous steps you updated Karma and relaunched it, so you should be looking at the main Karma screen:
+In the previous steps you updated Karma and relaunched it, so you should be looking at the main Karma screen ([larger](https://github.com/InformationIntegrationGroup/karma-step-by-step/wiki/images/21-updated-karma.gif)):
 
-[[images/21-updated-karma.png|center|frame|Karma home screen]]
+[[images/21-updated-karma.gif|center|frame|Karma home screen]]
+
+Typically, when we update the Karma master version, we bump up the version number. That is the little number after the "Karma" label: on mine it is version `v2.005`.
+When you have questions for us, please let us know what version you are running. We may have already fixed your problem in a more recent release.
+
+Let's get back to the tutorial. 
+Click `Import`, select `From File` and open the `museum-data.json` file from the `datasets` folder ([larger]()):
+
+[[images/22-museum-data.png|center|frame|museum-data.json screen]]
