@@ -1,3 +1,12 @@
+In the previous steps we mapped the `record_ID` column to a `crm:E42_Identifier`.
+In the next steps we will specify that the `record_ID` corresponds to a man-made object.
+
+There are multiple ways to do this.
+We could first add `crm:E22_Man-Made_Object` to the model and then define a URI for it.
+Here we will do it the other way around, first specify the URI and then adjust the model.
+
+To define the URI, we will use the `Pytransform` command on the `record_URI` column.
+Click on the heading for the `record_ID` column, and then select the `PyTransform` command
 ([larger](images/25-pytransform-record-uri.gif)):
 
 [[images/25-pytransform-record-uri.gif|center|frame|]]
