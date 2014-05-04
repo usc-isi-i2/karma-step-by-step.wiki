@@ -27,7 +27,11 @@ If the target of our link is already in the model, you can select it from this p
 1. `All Classes` shows all the classes in the ontologies you loaded in Karma.
 When you select a class from this list, Karma will add a new class to your model.
 
-In our case, 
+There are also two panels below `Property`:
+
+1. `Compatible Properties` shows properties whose domain and range are compatible for your choice of source and destination classes. 
+1. `All Properties` shows the list of all properties in the ontology.
+When a property is missing a domain or range declaration it will appear in this list.
 
 ([larger](images/30-add-outgoing-link-2.gif)):
 
