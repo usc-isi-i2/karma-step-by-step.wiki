@@ -33,10 +33,12 @@ There are also two panels below `Property`:
 1. `All Properties` shows the list of all properties in the ontology.
 When a property is missing a domain or range declaration it will appear in this list.
 
+For our dataset, we want the link to go to `E42_Identifier`, so :arrow_down: click on it
 ([larger](images/30-add-outgoing-link-2.gif)):
 
 [[images/30-add-outgoing-link-2.gif|center|frame|]]
 
+After you select `E42_Identifier`, the list in `Compatible Properties` shrinks to include only the properties compatible with `E22_Man-Made_Object` and `E42_Identifier`.
 
 ([larger](images/31-add-outgoing-link-3.gif)):
 
