@@ -23,4 +23,4 @@ Karma will re-apply all the commands that build the mapping/model, and if all go
 
 Your `E42_Identifier` is back!
 
-_Aside 1:_ you can apply a previously published model to any file that has the same structure as the file that you used to define the model in the first place.
+_Aside:_ you can apply a previously published model to any file that has the same structure as the file that you used to define the model in the first place.
