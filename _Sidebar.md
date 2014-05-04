@@ -14,7 +14,7 @@
 **Updating Karma**
 
 1. [[Getting a New Release]]
+1. [[Restarting Karma]]
 
 **Richer Mappings**
 
-1. [[Restarting Karma]]
