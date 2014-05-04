@@ -10,6 +10,13 @@ Click `Import`, select `From File` and open the `museum-data.json` file from the
 
 [[images/22-museum-data.gif|center|frame|museum-data.json screen]]
 
-To get the mapping/model back you need to use the `Apply R2RML Model` command ([larger](images/23-apply-r2rml-model.gif)):
+To get the mapping/model back you need to use the `Apply R2RML Model` command. 
+Click on the worksheet title, and select `Apply R2RML Model` from the menu ([larger](images/23-apply-r2rml-model.gif)):
+
+[[images/23-apply-r2rml-model.gif|center|frame|Apply R2RML Model]]
+
+Find the mapping/model file you saved in the [[Save-Your-Work]] step.
+In case you cannot find it, we put a copy of this file in the `models` folder of the tutorial: open `museum-data-model.txt`.
+Karma will re-apply all the commands that build the mapping/model, and if all goes well, your screen should look like this ([larger]())
 
 [[images/23-apply-r2rml-model.gif|center|frame|Apply R2RML Model]]
