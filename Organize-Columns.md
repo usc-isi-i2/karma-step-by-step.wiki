@@ -35,8 +35,20 @@ This means that the source contains a `Title` column that was hidden.
 
 [[images/37-organize-columns-title-2.gif|center|frame|]]
 
+The thin line expands to show that there is a `title` column with a nested column called `content`.
+You can hide it again by clicking on the "eye". Try it and then make it visible again.
 
+The "eye" icons on some columns are dimmed, 
+maining that you cannot hide them: when a column is mapped to the ontology, Karma does not allow you to hide it.
 
+You can also click on the "-" icons to collapse the hierarchy.
+Doing so only has effect in the `Organize Columns` dialog, and does not collapse the columns in the worksheet.
+If you want to hide columns in the worksheet you have to close their eyes.
+
+In our display, the lines lines between the classes look messy.
+We can fix this by moving the `record_identifier_uri` column ahead of the `record_uri` column.
+To rearrange the columns, drag the columns up and down:
+:arrow_down: drag `record_identifier_uri` above `record_uri`
 ([larger](images/38-organize-columns-drag.gif)):
 
 [[images/38-organize-columns-drag.gif|center|frame|]]
