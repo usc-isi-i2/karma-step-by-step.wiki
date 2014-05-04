@@ -12,3 +12,4 @@
 1. [[OpenRDF Triple Store]]
 
 **Richer Mappings**
+1. [[Restarting Karma]]
