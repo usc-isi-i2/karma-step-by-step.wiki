@@ -39,7 +39,7 @@ The thin line expands to show that there is a `title` column with a nested colum
 You can hide it again by clicking on the "eye". Try it and then make it visible again.
 
 The "eye" icons on some columns are dimmed, 
-maining that you cannot hide them: when a column is mapped to the ontology, Karma does not allow you to hide it.
+meaning that you cannot hide them: when a column is mapped to the ontology, Karma does not allow you to hide it.
 
 You can also click on the "-" icons to collapse the hierarchy.
 Doing so only has effect in the `Organize Columns` dialog, and does not collapse the columns in the worksheet.
@@ -53,8 +53,7 @@ To rearrange the columns, drag the columns up and down:
 
 [[images/38-organize-columns-drag.gif|center|frame|]]
 
-
-
+When you release the mouse, the columns appear in the new order
 ([larger](images/39-organize-columns-2.gif)):
 
 [[images/39-organize-columns-2.gif|center|frame|]]
