@@ -64,4 +64,6 @@ When you release the mouse, the columns appear in the new order
 [[images/40-e22-model-completed.gif|center|frame|]]
 
 Now the display is neatly organized. 
-The next step is to map the `title` column.
+The next step is to map the `title` column, but before we do that, do `Publish Model` to save our changes.
+Save the R2RML file as `museum-data-model-2`. 
+If you lose it, don't worry, I put a copy of it in the `models` folder of the tutorial.
