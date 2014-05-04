@@ -11,7 +11,10 @@
 1. [[Publish RDF]]
 1. [[OpenRDF Triple Store]]
 
+**Updating Karma**
+
+1. [[Getting a New Relase]]
+
 **Richer Mappings**
 
-1. [[Updating Karma]]
 1. [[Restarting Karma]]
