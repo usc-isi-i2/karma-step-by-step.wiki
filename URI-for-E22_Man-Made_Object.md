@@ -28,25 +28,25 @@ Your screen will have the new `record_uri` column as the second column.
 
 [[images/26-record-uri.gif|center|frame|record_uri added to the worksheet]]
 
-_Aside: _ on my screen I clicked on the cell in the second row. Karma shows me a box to edit the value, and in case the value is too long to view in the cells I would be able to see the whole value in the popup box.
+_Aside:_ on my screen I clicked on the cell in the second row. Karma shows me a box to edit the value, and in case the value is too long to view in the cells I would be able to see the whole value in the popup box.
 
-
+The next step is to map the new `record_uri` column to our ontology.
+To map a column to the ontology we always use the `Set Semantic Type` command, so click on the `record_uri` column and select `Set Semantic Type`
 ([larger](images/27-uri-of-e22-man-made-object.gif)):
 
 [[images/27-uri-of-e22-man-made-object.gif|center|frame|]]
 
-
-
+The first suggestion is correct, so click on the checkbox and then click `Save`
 ([larger](images/28-e22-man-made-object-default.gif)):
 
 [[images/28-e22-man-made-object-default.gif|center|frame|]]
 
+The `E22_Man-Made_Object` appears in the model, and Karma automatically connected it to our `E42_Identifier` that we had previously on our model.
+Karma used the `P130_shows_features_of` property in the CRM ontology to connect the two classes.
 
+Even though the domain and range of `P130_shows_features_of` is consistent with the two classes you have in the ontology (see [CRM documentation fpr P130](http://www.cidoc-crm.org/html/5.0.4/cidoc-crm.html#P130)), this is not the property that correctly models the information we have in our worksheet.
 
+In the next section we will adjust the model to use the appropriate property.
 
-
-([larger](images/.gif)):
-
-[[images/.gif|center|frame|]]
 
 
