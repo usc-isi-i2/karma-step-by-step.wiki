@@ -28,7 +28,7 @@ Your screen will have the new `record_uri` column as the second column.
 
 [[images/26-record-uri.gif|center|frame|record_uri added to the worksheet]]
 
-_Aside:_ on my screen I clicked on the cell in the second row. Karma shows me a box to edit the value, and in case the value is too long to view in the cells I would be able to see the whole value in the popup box.
+_Aside:_ on my screen I clicked on the cell in the second row. Karma shows me a box to edit the value, and if the value is too long to view in the cells I would be able to see the whole value in the popup box.
 
 The next step is to map the new `record_uri` column to our ontology.
 To map a column to the ontology we always use the `Set Semantic Type` command, so click on the `record_uri` column and select `Set Semantic Type`
