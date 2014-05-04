@@ -17,6 +17,10 @@ Click on the worksheet title, and select `Apply R2RML Model` from the menu ([lar
 
 Find the mapping/model file you saved in the [[Save-Your-Work]] step.
 In case you cannot find it, we put a copy of this file in the `models` folder of the tutorial: open `museum-data-model.txt`.
-Karma will re-apply all the commands that build the mapping/model, and if all goes well, your screen should look like this ([larger](images/24-restored-model.gif))
+Karma will re-apply all the commands that build the mapping/model, and if all goes well, your screen should look like this ([larger](images/24-restored-model.gif)):
 
 [[images/24-restored-model.gif|center|frame|Restored Model]]
+
+Your `E42_Edientifier` is back!
+
+_Aside 1:_ you can apply a previously published model to any file that has the same structure as the file that you used to define the model in the first place.
