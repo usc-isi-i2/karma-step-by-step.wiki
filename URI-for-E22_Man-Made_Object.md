@@ -31,7 +31,8 @@ Your screen will have the new `record_uri` column as the second column
 _Aside:_ on my screen I clicked on the cell in the second row. Karma shows me a box to edit the value, and if the value is too long to view in the cells I would be able to see the whole value in the popup box.
 
 The next step is to map the new `record_uri` column to our ontology.
-To map a column to the ontology we always use the `Set Semantic Type` command, so click on the `record_uri` column and select `Set Semantic Type`
+To map a column to the ontology we always use the `Set Semantic Type` command, so click on the `record_uri` column and select `Set Semantic Type`.
+Karma shows the screen to define Semantic Types
 ([larger](images/27-uri-of-e22-man-made-object.gif)):
 
 [[images/27-uri-of-e22-man-made-object.gif|center|frame|]]
