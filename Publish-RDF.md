@@ -7,3 +7,6 @@ Click on the name of your source to invoke the `Publish RDF` command ([larger](h
 
 [[images/15-publish-rdf-menu.gif|center|frame|Publish RDF command]]
 
+[[images/16-publish-rdf-dialog.png|center|frame|Publish RDF command]]
+
+[[images/17-rdf-link.png|center|frame|Publish RDF command]]
