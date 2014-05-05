@@ -49,3 +49,5 @@ def languageUri():
 def objectTypeUri():
 	return "thesauri/objecttype/"+getValue("values").lower().replace(' ','')
 ```
+
+In the next step we will use the functions defined in this library.
