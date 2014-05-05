@@ -46,13 +46,13 @@ We want to use `rdfs:label` as the property.
 [[images/46a-set-semantic-type-5.gif|center|frame|]]
 
 The list quickly filters down and shows the `rdfs:label` property that we want.
-:arrow_down: Click on it, and then :arrow_down: click on the `Save` button in the dialog
+:arrow_down: Click on it
 ([larger](images/46b-set-semantic-type-6.gif)):
 
 [[images/46b-set-semantic-type-6.gif|center|frame|]]
 
-
-
+Now the `Set Semantic Type` dialog shows the property and class that we want, namely `rdfs:label` of `crmE35_Title`.
+:arrow_down: Click the `Save` button to record the Semantic Type
 ([larger](images/47-title-mapping-1.gif)):
 
 [[images/47-title-mapping-1.gif|center|frame|]]
