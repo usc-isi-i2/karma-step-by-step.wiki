@@ -94,8 +94,14 @@ Your `PyTransform` screen should look like this
 [[images/52-title-uri-column.gif|center|frame|]]
 
 The `record-title-uri` now needs a Semantic Type. 
-:arrow_down: Click on the `record-title-uri` label and select `PyTransform`
+:arrow_down: Click on the `record-title-uri` label and select `Set Semantic Type`
 ([larger](images/53-title-uri-semantic-type.gif)):
 
 [[images/53-title-uri-semantic-type.gif|center|frame|]]
 
+None of Karma's suggestion is correct, so let's edit the third one (`uri of crm:E55_Type1`), where we only need to edit the class name.
+:arrow_down: Click `Edit`, then :arrow_down: click on the type-in box and start typing `title`. 
+The list quickly narrows down to show `crm:E35_Title1` and `crm:E35_Title1 (add)`
+([larger](images/54-title-uri-semantic-type-filter.gif)):
+
+[[images/54-title-uri-semantic-type-filter.gif|center|frame|]]
