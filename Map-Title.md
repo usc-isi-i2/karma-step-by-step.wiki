@@ -81,9 +81,14 @@ Use the `PyTransform` command to do this:
 1. :arrow_down: Click on column `record_ID` and select `PyTransform`.
 1. :arrow_down: Click on `Name of new column` and give it name `record_title_uri`.
 1. :arrow_down: Type `return "object/"+getValue("record_ID")+"/title"`
-1.  :arrow_down: Click Preview results for top 5 rows to see what your script does in the first five rows.
+1. :arrow_down: Click `Preview results for top 5 rows` to see what your script does in the first five rows.
 
 Your `PyTransform` screen should look like this
 ([larger](images/51-pytransform-title-uri.gif)):
 
 [[images/51-pytransform-title-uri.gif|center|frame|]]
+
+:arrow_down: Click `Save` to apply the `PyTransform`
+([larger](images/52-title-uri-column.gif)):
+
+[[images/52-title-uri-column.gif|center|frame|]]
