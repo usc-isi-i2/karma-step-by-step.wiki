@@ -30,3 +30,22 @@ __init__$py.class	__init__.py		museum.py
 In that directory you see `museum.py`. 
 That is where I put all the Python scripts for this tutorial.
 You can have multiple files and name them as you wish.
+
+Here are the contents of `museum.py`:
+>``` python
+def recordUri():
+	return "record/"+getValue("record_ID")
+
+def recordIdentifierUri():
+	return "object/"+getValue("record_ID")+"/identifier"
+
+def titleUri():
+	return "object/"+getValue("record_ID")+"/title"
+
+def languageUri():
+	if getValue("values"):
+  		return "thesauri/language/"+getValue("values").lower().replace(' ','')
+
+def objectTypeUri():
+	return "thesauri/objecttype/"+getValue("values").lower().replace(' ','')
+```
