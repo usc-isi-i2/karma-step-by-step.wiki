@@ -22,3 +22,4 @@
 1. [[URI for E22_Man-Made_Object]]
 1. [[Add Link]]
 1. [[Organize Columns]]
+1. [[Map Title]]
