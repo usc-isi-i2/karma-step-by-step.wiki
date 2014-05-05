@@ -57,19 +57,33 @@ Now the `Set Semantic Type` dialog shows the property and class that we want, na
 
 [[images/47-title-mapping-1.gif|center|frame|]]
 
-
+`E35_Title` appears in the model, and Karma adds the `P102_has_title` between `E42_Identifier` and our new `E35_Title` class.
+This is not quite correct because the link source should be `E22_Man-Made-_Object`.
+This is easy to fix: :arrow_down: click on the `P102_has_title` link and select `Change From`
 ([larger](images/48-change-from.gif)):
 
 [[images/48-change-from.gif|center|frame|]]
 
-
+Now :arrow_down: click on `E22_Man-Made-_Object` and the :arrow_down: click `Save` to record the change
 ([larger](images/49-change-from-e22.gif)):
 
 [[images/49-change-from-e22.gif|center|frame|]]
 
-
+The mapping is now correct
 ([larger](images/50-title-mapping-correct.gif)):
 
 [[images/50-title-mapping-correct.gif|center|frame|]]
 
+But we are not finished with "title".
+It is a good idea to assign a URI to every class, so we ought to assign a URI to `E35_Title`.
+Use the `PyTransform` command to do this:
 
+1. :arrow_down: Click on column `record_ID` and select `PyTransform`.
+1. :arrow_down: Click on `Name of new column` and give it name `record_title_uri`.
+1. :arrow_down: Type `return "object/"+getValue("record_ID")+"/title"`
+1.  :arrow_down: Click Preview results for top 5 rows to see what your script does in the first five rows.
+
+Your `PyTransform` screen should look like this
+([larger](images/48-change-from.gif)):
+
+[[images/48-change-from.gif|center|frame|]]
