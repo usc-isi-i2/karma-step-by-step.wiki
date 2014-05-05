@@ -7,7 +7,7 @@ Go ahead
 
 [[images/41-set-semantic-type-menu.gif|center|frame|]]
 
-Karma shows the `Set Semantic Type` dialog for content
+Karma shows the `Set Semantic Type` dialog for the `content` column
 ([larger](images/42-set-semantic-type-1.gif)):
 
 [[images/42-set-semantic-type-1.gif|center|frame|]]
@@ -24,7 +24,11 @@ Now your dialog should look like this
 
 [[images/43-set-semantic-type-2.gif|center|frame|]]
 
+On the left side is a panel to specify a `Property` and on the right is a panel to specify a `Class`.
+Our column is about "title", and I know that there is a class in the CRM ontology for titles, but I don't remember its name.
+I can search for it by typing `title` in the type-in box for `Class`.
 
+:arrow_down: Click in the type-in box for `Class` and start typing `title`. After a few characters, the list filters down and shows `crm:E35_Ttile`
 ([larger](images/44-set-semantic-type-3.gif)):
 
 [[images/44-set-semantic-type-3.gif|center|frame|]]
