@@ -84,6 +84,6 @@ Use the `PyTransform` command to do this:
 1.  :arrow_down: Click Preview results for top 5 rows to see what your script does in the first five rows.
 
 Your `PyTransform` screen should look like this
-([larger](images/48-change-from.gif)):
+([larger](images/51-pytransform-title-uri.gif)):
 
-[[images/48-change-from.gif|center|frame|]]
+[[images/51-pytransform-title-uri.gif|center|frame|]]
