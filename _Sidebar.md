@@ -17,7 +17,7 @@
 1. [[Restarting Karma]]
 1. [[Reloading a Published Model]]
 
-**Mapping Record_ID and Title**
+**Semantic Types and Links**
 
 1. [[URI for E22_Man-Made_Object]]
 1. [[Add Link]]
