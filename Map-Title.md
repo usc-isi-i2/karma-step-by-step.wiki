@@ -28,26 +28,22 @@ On the left side is a panel to specify a `Property` and on the right is a panel 
 Our column is about "title", and I know that there is a class in the CRM ontology for titles, but I don't remember its name.
 I can search for it by typing `title` in the type-in box for `Class`.
 
-:arrow_down: Click in the type-in box for `Class` and start typing `title`. After a few characters, the list filters down and shows `crm:E35_Ttile`
+:arrow_down: Click in the type-in box for `Class` and start typing `title`. After a few characters, the list filters down and shows `crm:E35_Title`
 ([larger](images/44-set-semantic-type-3.gif)):
 
 [[images/44-set-semantic-type-3.gif|center|frame|]]
 
-
-
-
-
-
-
-
+:arrow_down: Click on `crm:E35_Title`
 ([larger](images/45-set-semantic-type-4.gif)):
 
 [[images/45-set-semantic-type-4.gif|center|frame|]]
 
+The panel below property changes showing the compatible properties.
+We want to use `rdfs:label` as the property.
+:arrow_down: Click in the type-in box for `Property` and start typing `label`
+([larger](images/46a-set-semantic-type-5.gif)):
 
-([larger](images/46-set-semantic-type-5.gif)):
-
-[[images/46-set-semantic-type-5.gif|center|frame|]]
+[[images/46a-set-semantic-type-5.gif|center|frame|]]
 
 
 ([larger](images/47-title-mapping-1.gif)):
