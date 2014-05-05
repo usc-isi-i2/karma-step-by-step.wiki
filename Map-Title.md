@@ -7,7 +7,7 @@ Go ahead
 
 [[images/41-set-semantic-type-menu.gif|center|frame|]]
 
-
+Karma shows the `Set Semantic Type` dialog for content
 ([larger](images/42-set-semantic-type-1.gif)):
 
 [[images/42-set-semantic-type-1.gif|center|frame|]]
