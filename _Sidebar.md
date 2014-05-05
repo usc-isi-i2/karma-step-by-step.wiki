@@ -17,7 +17,7 @@
 1. [[Restarting Karma]]
 1. [[Reloading a Published Model]]
 
-**Richer Mappings**
+**Mapping Record_ID and Title**
 
 1. [[URI for E22_Man-Made_Object]]
 1. [[Add Link]]
