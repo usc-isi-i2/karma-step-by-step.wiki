@@ -92,3 +92,10 @@ Your `PyTransform` screen should look like this
 ([larger](images/52-title-uri-column.gif)):
 
 [[images/52-title-uri-column.gif|center|frame|]]
+
+The `record-title-uri` now needs a Semantic Type. 
+:arrow_down: Click on the `record-title-uri` label and select `PyTransform`
+([larger](images/53-title-uri-semantic-type.gif)):
+
+[[images/53-title-uri-semantic-type.gif|center|frame|]]
+
