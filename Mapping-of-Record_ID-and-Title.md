@@ -11,13 +11,11 @@ From column: _doc / descriptiveNonRepeating / record_ID_
 >``` python
 return "object/"+getValue("record_ID")+"/identifier"
 ```
-
 #### _record_uri_
 From column: _doc / descriptiveNonRepeating / record_ID_
 >``` python
 return "object/"+getValue("record_ID")
 ```
-
 #### _record_title_uri_
 From column: _doc / descriptiveNonRepeating / record_ID_
 >``` python
