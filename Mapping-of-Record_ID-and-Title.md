@@ -26,11 +26,11 @@ return "object/"+getValue("record_ID")+"/title"
 >### Semantic Types
 | Column | Property | Class |
 |  ----- | -------- | ----- |
-| _record_identifier_uri_ | `http://isi.edu/integration/karma/dev#classLink` | `http://www.cidoc-crm.org/cidoc-crm/E42_Identifier1`|
-| _record_ID_ | `http://www.w3.org/2000/01/rdf-schema#label` | `http://www.cidoc-crm.org/cidoc-crm/E42_Identifier1`|
-| _record_uri_ | `http://isi.edu/integration/karma/dev#classLink` | `http://www.cidoc-crm.org/cidoc-crm/E22_Man-Made_Object1`|
-| _content_ | `http://www.w3.org/2000/01/rdf-schema#label` | `http://www.cidoc-crm.org/cidoc-crm/E35_Title1`|
-| _record_title_uri_ | `http://isi.edu/integration/karma/dev#classLink` | `http://www.cidoc-crm.org/cidoc-crm/E35_Title1`|
+| _record_identifier_uri_ | `uri` | `crm:E42_Identifier1`|
+| _record_ID_ | `rdfs:label` | `crm:E42_Identifier1`|
+| _record_uri_ | `uri` | `crm:E22_Man-Made_Object1`|
+| _content_ | `rdfs:label` | `crm:E35_Title1`|
+| _record_title_uri_ | `uri` | `crm:E35_Title1`|
 
 
 >### Links
