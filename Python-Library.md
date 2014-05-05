@@ -32,7 +32,7 @@ That is where I put all the Python scripts for this tutorial.
 You can have multiple files and name them as you wish.
 
 Here are the contents of `museum.py`:
->``` python
+``` python
 def recordUri():
 	return "record/"+getValue("record_ID")
 
