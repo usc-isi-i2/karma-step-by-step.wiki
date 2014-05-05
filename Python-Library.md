@@ -37,10 +37,10 @@ def recordUri():
 	return "record/"+getValue("record_ID")
 
 def recordIdentifierUri():
-	return "object/"+getValue("record_ID")+"/identifier"
+	return "record/"+getValue("record_ID")+"/identifier"
 
 def titleUri():
-	return "object/"+getValue("record_ID")+"/title"
+	return "record/"+getValue("record_ID")+"/title"
 
 def languageUri():
 	if getValue("values"):
