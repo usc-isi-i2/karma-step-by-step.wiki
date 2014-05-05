@@ -36,5 +36,5 @@ return "object/"+getValue("record_ID")+"/title"
 >### Links
 | From | Property | To |
 |  --- | -------- | ---|
-| `crm:E22_Man-Made_Object1` | `http://www.cidoc-crm.org/cidoc-crm/P102_has_title` | `crm:E35_Title1`|
-| `crm:E22_Man-Made_Object1` | `http://www.cidoc-crm.org/cidoc-crm/P1_is_identified_by` | `crm:E42_Identifier1`|
+| `crm:E22_Man-Made_Object1` | `crm:P102_has_title` | `crm:E35_Title1`|
+| `crm:E22_Man-Made_Object1` | `crm:P1_is_identified_by` | `crm:E42_Identifier1`|
