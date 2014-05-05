@@ -46,7 +46,7 @@ We want to use `rdfs:label` as the property.
 [[images/46a-set-semantic-type-5.gif|center|frame|]]
 
 The list quickly filters down and shows the `rdfs:label` property that we want.
-:arrow_down: Click on it
+:arrow_down: Click on it, and then :arrow_down: click on the `Save` button in the dialog
 ([larger](images/46b-set-semantic-type-6.gif)):
 
 [[images/46b-set-semantic-type-6.gif|center|frame|]]
