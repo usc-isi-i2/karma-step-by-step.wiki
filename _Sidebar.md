@@ -23,4 +23,4 @@
 1. [[Add Link]]
 1. [[Organize Columns]]
 1. [[Map Title]]
-1. [[Mapping of Record_ID and title]]
+1. [[Mapping of Record_ID and Title]]
