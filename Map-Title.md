@@ -99,9 +99,26 @@ The `record-title-uri` now needs a Semantic Type.
 
 [[images/53-title-uri-semantic-type.gif|center|frame|]]
 
-None of Karma's suggestion is correct, so let's edit the third one (`uri of crm:E55_Type1`), where we only need to edit the class name.
-:arrow_down: Click `Edit`, then :arrow_down: click on the type-in box and start typing `title`. 
-The list quickly narrows down to show `crm:E35_Title1` and `crm:E35_Title1 (add)`
+None of Karma's suggestion is correct, so let's edit the third one (`uri of crm:E55_Type1 (add)`), where we only need to edit the class name.
+:arrow_down: Click `Edit`, then :arrow_down: click on the type-in box and start typing `title`
 ([larger](images/54-title-uri-semantic-type-filter.gif)):
 
 [[images/54-title-uri-semantic-type-filter.gif|center|frame|]]
+
+The list quickly narrows down to show `crm:E35_Title1` and `crm:E35_Title2 (add)`.
+:arrow_down: Click on `crm:E35_Title1` as this is the one you have on the screen. 
+Clicking on `crm:E35_Title2 (add)` would allow you to create a new `E35_Title2` on the screen, which we don't want in this case.
+
+:arrow_down: Click `Save` to record the Semantic Type
+([larger](images/55-mapping-e35-title.gif)):
+
+[[images/55-mapping-e35-title.gif|center|frame|]]
+
+The model is correct, but a bit messy.
+Practice using `Organize Columns` to make it look like this
+([larger](images/56-mapping-e35-title-organized.gif)):
+
+[[images/56-mapping-e35-title-organized.gif|center|frame|]]
+
+Finish up by publishing your model and saving a copy for later.
+If you want to get back to this step, my saved my published model as `museum-data-model-3.txt` in the `models` folder.
