@@ -12,7 +12,14 @@ Karma shows the `Set Semantic Type` dialog for content
 
 [[images/42-set-semantic-type-1.gif|center|frame|]]
 
+None of the suggestions are correct.
+Our `content` column contains the titles of artworks, and Karma is only suggesting URIs.
+We need to add a new row to the `Semantic Types` list where we can specify a property and a class.
+To do so, :arrow_down: click on `Add Synonym Semantic Type` and in the new row that appears, :arrow_down: click on the `Edit` button.
 
+_Aside:_  `Add Synonym Semantic Type` is not the best name for the command that adds a new row. We will fix this in a future release.
+ 
+Now your dialog should look like this
 ([larger](images/43-set-semantic-type-2.gif)):
 
 [[images/43-set-semantic-type-2.gif|center|frame|]]
