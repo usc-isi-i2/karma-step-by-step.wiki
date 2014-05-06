@@ -21,11 +21,11 @@ CRF_Models		UserUploadedFiles	preloaded-ontologies
 JSON			datasets		python
 README.md		documentation
 ```
-There is a `python` folder there. Go to `python/karma/transformation/`:
+There is a `python` folder there. Put your Python scripts there:
 ``` bash
-szeke:karma szekely> cd python/karma/transformation/
-szeke:transformation szekely> ls
-__init__$py.class	__init__.py		museum.py
+szeke:karma szekely> cd python/
+szeke:python szekely> ls
+museum.py
 ```
 In that directory you see `museum.py`. 
 That is where I put all the Python scripts for this tutorial.
