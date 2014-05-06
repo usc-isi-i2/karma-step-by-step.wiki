@@ -1,5 +1,31 @@
+Our `museum-data.json` file has a `language` column that specifies the language for records about books, songs, etc. Many entries are empty. When we map this column we have to be careful to generate RDF triples only for the non-empty entries.
 
+We are going to model the language using the CRM `E56_Language` class.
+We can add the class first and then define it's URI, but this time we are going to define the URI first.
 
+The list of different languages come from a controlled vocabulary.
+I don't have the complete list of languages, but it does not matter. 
+With Karma we can infer the controlled vocabulary from the data and define a thesaurus for it.
+
+The first step is to decide on the URI scheme for thesauri.
+Typically, datasets use several controlled vocabularies, so we are going to use URIs like the following.
+```
+thesauri/language/dakotalanguage
+``` 
+The `thesauri/` prefix indicates that the URI belongs to a controlled vocabulary.
+The `language/` part indicates that the term belongs to a controlled vocabulary that we are calling "language".
+The `dakotalanguage` part is the URI suffix for a particular language.
+
+Our task now is to define these URIs in Karma.
+You've done this several times before.
+:arrow_down: Click on the `values` heading under the `language` column to invoke `PyTransform`.
+
+_Aside:_ Remember that `PyTransform` is available for the lowest-level columns in your worksheet. 
+In this case, because a record can have multiple languages, the language is inside a `values` column nested within the `language` column.
+
+Fill in the `PyTransform` dialog as follows:
+- Enter `language_uri` in the name of the new column.
+- Enter `languageUri()` in the box for the Python script
 ([larger](images/57-language-uri.gif)):
 
 [[images/57-language-uri.gif|center|frame|]]
