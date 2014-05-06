@@ -46,13 +46,14 @@ _Aside:_ In a production system we would do additional cleanup to remove special
 Our `languageUri()` will transform `Dakota language` into 
 `thesauri/language/dakotalanguage`
 
-When you are done with the `PyTransform`, :arrow_down: `Save` and let's proceed to define the Semantic Type as shown below
+When you are done with the `PyTransform`, :arrow_down: `Save` and let's proceed to define the Semantic Type for `language_uri`as shown below
 ([larger](images/58-language-uri-semantic-type.gif)):
 
 [[images/58-language-uri-semantic-type.gif|center|frame|]]
 
-
-
+After filling out the Semantic Type dialog, :arrow_down: click `Save`.
+Karma will add it to the mapping, but we need to change the incoming `P1i_identifies` link to `E56_Language1`.
+:arrow_down: Click on `P1i_identifies`, select `Change From` and fill out the dialog as follows
 ([larger](images/59-e56-language-link.gif)):
 
 [[images/59-e56-language-link.gif|center|frame|]]
