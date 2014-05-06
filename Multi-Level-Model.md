@@ -55,7 +55,7 @@ After filling out the Semantic Type dialog, :arrow_down: click `Save`.
 Karma will add it to the mapping, but we need to change the incoming `P1i_identifies` link to `E56_Language1`.
 
 This is going to be a bit complicated because CRM is complicated (or precise). In CRM, man-made objects don't have a language, so we are not allowed to have a link from `E22_Man-made_Object` to `E56_Language`.
-Man-made objects can carry an information object, and this information object ca have a language.
+Man-made objects can carry an information object, and this information object can have a language.
 So, we need to introduce an `E73_Information_Object`.
 
 This is easy to do in Karma.
