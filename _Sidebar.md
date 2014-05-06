@@ -30,3 +30,7 @@
 1. [[Python Library]]
 1. [[Multi-Level Model]]
 1. [[Summary 2]]
+
+**Mapping Thesauri**
+
+1. [[Simplifying a Dataset]]
