@@ -79,6 +79,12 @@ Note that when you select `E22_Man-made_Object` in the `From Class` section, the
 This is always a good indication that you are using the ontology as it was intended.
 Not all ontologies are as well designed as CRM, so often the correct property is in the `All Properties` section.
 
+([larger](images/60a-after-information-object-link.gif)):
+
+[[images/60a-after-information-object-link.gif|center|frame|]]
+
+
+
 ([larger](images/61-e73-semantic-type.gif)):
 
 [[images/61-e73-semantic-type.gif|center|frame|]]
