@@ -79,22 +79,36 @@ Note that when you select `E22_Man-made_Object` in the `From Class` section, the
 This is always a good indication that you are using the ontology as it was intended.
 Not all ontologies are as well designed as CRM, so often the correct property is in the `All Properties` section.
 
+The mapping for language now looks good: all the classes are connected the way we want 
 ([larger](images/60a-after-information-object-link.gif)):
 
 [[images/60a-after-information-object-link.gif|center|frame|]]
 
+_Aside:_ Karma automatically deleted the `P1i_identifies` link that we had in a previous version of the mapping because it realized that we don't need this link anymore.
 
+The mapping for language is not complete:
 
-([larger](images/61-e73-semantic-type.gif)):
+1. We defined the URI for our language thesaurus, but we didn't define the thesaurus yet: we will define the thesaurus using SKOS later.
+1. Our `E73_Information_Object` doesn't have a URI, so when we generate RDF it will produce a blank nodes, and we rather make a URI for every node.
 
-[[images/61-e73-semantic-type.gif|center|frame|]]
+Let's tackle the second issue first.
+Our `E73_Information_Object` is associated with the man-made object, so we will define it's URI based on `Record_ID`.
+:arrow_down: Click on the `record_ID` column, and select `PyTransform`.
+Fill out the form as follows:
+- Enter `information_object_uri` in the name of the new column.
+- Enter `return informationObjectUri()` in the box for the Python script
+([larger](images/61-information-object-uri.gif)):
 
+[[images/61-information-object-uri.gif|center|frame|]]
 
-
+The mapping of language is now half-complete. We modeled the language of the different records, but we still need to define the thesaurus
 ([larger](images/62-language-model.gif)):
 
 [[images/62-language-model.gif|center|frame|]]
 
+My model looks a bit messy, so I am going to `Organize Columns` before we tackle the SKOS model
+([larger](images/63-language-model-nice.gif)):
 
+[[images/62-language-model-nice.gif|center|frame|]]
 
 
