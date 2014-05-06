@@ -109,6 +109,6 @@ The mapping of language is now half-complete. We modeled the language of the dif
 My model looks a bit messy, so I am going to `Organize Columns` before we tackle the SKOS model
 ([larger](images/63-language-model-nice.gif)):
 
-[[images/62-language-model-nice.gif|center|frame|]]
+[[images/63-language-model-nice.gif|center|frame|]]
 
 
