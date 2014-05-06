@@ -53,23 +53,31 @@ When you are done with the `PyTransform`, :arrow_down: `Save` and let's proceed 
 
 After filling out the Semantic Type dialog, :arrow_down: click `Save`.
 Karma will add it to the mapping, but we need to change the incoming `P1i_identifies` link to `E56_Language1`.
+
+This is going to be a bit complicated because CRM is complicated (or precise). In CRM, man-made objects don't have a language, so we are not allowed to have a link from `E22_Man-made_Object` to `E56_Language`.
+Man-made objects can carry an information object, and this information object ca have a language.
+So, we need to introduce an `E73_Information_Object`.
+
+This is easy to do in Karma.
 :arrow_down: Click on `P1i_identifies`, select `Change From` and fill out the dialog as follows
 ([larger](images/59-e56-language-link.gif)):
 
 [[images/59-e56-language-link.gif|center|frame|]]
 
-
-
+After filling out the `Change From` dialog, :arrow_down: click `Save` and your model will look like this
 ([larger](images/59a-after-language-link.gif)):
 
 [[images/59a-after-language-link.gif|center|frame|]]
 
-
+The links are not correct. We need a link from `E22_Man-made_Object` to our new `E73_Information_Object`.
+:arrow_down: Click on `E73_Information_Object`, select `Add Incoming Link` and fill out the form as follows
 ([larger](images/60-e73-information-object-link.gif)):
 
 [[images/60-e73-information-object-link.gif|center|frame|]]
 
-
+Note that when you select `E22_Man-made_Object` in the `From Class` section, the `P128_carries` property appears in the section for `Compatible Properties`.
+This is always a good indication that you are using the ontology as it was intended.
+Not all ontologies are as well designed as CRM, so often the correct property is in the `All Properties` section.
 
 ([larger](images/61-e73-semantic-type.gif)):
 
