@@ -25,13 +25,28 @@ In this case, because a record can have multiple languages, the language is insi
 
 Fill in the `PyTransform` dialog as follows:
 - Enter `language_uri` in the name of the new column.
-- Enter `languageUri()` in the box for the Python script
+- Enter `return languageUri()` in the box for the Python script
 ([larger](images/57-language-uri.gif)):
 
 [[images/57-language-uri.gif|center|frame|]]
 
+`languageUri()` is a function in our `museum.py` library of Python functions for this project. 
+`languageUri()` is defined as follows:
+``` Python
+def languageUri():
+	if getValue("values"):
+  		return "thesauri/language/"+getValue("values").lower().replace(' ','')
+```
+We use an `if` statement to test whether the `values` column has a value.
+If it does, then we concatenate `language` with a cleaned-up representation of value of the `values` column.
+We use the `lower` function to convert the text to lowercase, and then use the `replace` function to remove spaces.
 
+_Aside:_ In a production system we would do additional cleanup to remove special characters and consolidate minor variations in spelling.
 
+Our `languageUri()` will transform `Dakota language` into 
+`thesauri/language/dakotalanguage`
+
+When you are done with the `PyTransform`, :arrow_down: `Save` and let's proceed to define the Semantic Type as shown below
 ([larger](images/58-language-uri-semantic-type.gif)):
 
 [[images/58-language-uri-semantic-type.gif|center|frame|]]
