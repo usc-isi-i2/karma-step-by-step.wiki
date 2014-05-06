@@ -5,8 +5,6 @@ Here is the summary of ouf mapping so far
 
 You can restore this mapping by re-loading the Karma page, importing the `museum-data.json` file and invoking `Apply R2RML Model`, and selecting `museum-data-model-4.txt` from the `models` folder.
 
-## museum-data.json
-
 ### PyTransforms
 #### _record_identifier_uri_
 From column: _doc / descriptiveNonRepeating / record_ID_
