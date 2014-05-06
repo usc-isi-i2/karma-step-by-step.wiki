@@ -60,6 +60,11 @@ Karma will add it to the mapping, but we need to change the incoming `P1i_identi
 
 
 
+([larger](images/59a-after-language-link.gif)):
+
+[[images/59a-after-language-link.gif|center|frame|]]
+
+
 ([larger](images/60-e73-information-object-link.gif)):
 
 [[images/60-e73-information-object-link.gif|center|frame|]]
