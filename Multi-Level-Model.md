@@ -31,7 +31,7 @@ Fill in the `PyTransform` dialog as follows:
 [[images/57-language-uri.gif|center|frame|]]
 
 `languageUri()` is a function in our `museum.py` library of Python functions for this project. 
-`languageUri()` is defined as follows:
+It is defined as follows:
 ``` Python
 def languageUri():
 	if getValue("values"):
