@@ -1,4 +1,7 @@
 These are the scripts we use to load the SAAM data into an OpenRDF Sesame store. 
+These scripts work on any triple store that supports the Sesame REST API.
+
+_Aside:_ We are now using Virtuoso, which provides a different API and needs different scripts.
 
 ``` bash
 #!/bin/bash
@@ -16,7 +19,6 @@ sesameEndpoint=http://lod.isi.edu/openrdf-sesame/repositories/saam_openrdf/state
 #sesameEndpoint=http://localhost:8080/openrdf-sesame/repositories/saam_openrdf/statements
 
 sesameUploadEndpoint=$sesameEndpoint?baseURI='<http://collection.americanart.si.edu/id/>'
-
 
 # Uncomment to clear the repo 
 curl -X DELETE $sesameEndpoint
