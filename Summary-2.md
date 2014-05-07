@@ -1,4 +1,4 @@
-Here is the summary of ouf mapping so far
+Here is the summary of our mapping so far
 ([larger](images/63-language-model-nice.gif)):
 
 [[images/63-language-model-nice.gif|center|frame|]]
