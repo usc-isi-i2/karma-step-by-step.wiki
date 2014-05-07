@@ -1,16 +1,21 @@
-
-
-
-
-
-
-
-
+In this section we are going to map our new `language.json` dataset to SKOS.
+Here is `language.json` after you import it in Karma
 ([larger](images/70-language-worksheet.gif)):
 
 [[images/70-language-worksheet.gif|center|frame|]]
 
+_Aside:_ if you are working with a relational database, it is easy to use a SQL query to retrieve the unique values in a column.
 
+To map a controlled vocabulary to SKOS, we define a `skos:Concept` for each term in the vocabulary.
+In the simplest case, we define a URI for each `skos:Concept` and a `skos:prefLabel` for each term.
+I more complex cases, we may define `skos:altLabel` to record alternative labels, and if the terms are organized in a hierarchy, we define `skos:brader` and `skos:narrower` properties between them.
+
+The first step is to define URIs for our terms.
+We already defined URIs for languages, so it is critical that we use the same URIs here.
+To define the URI, :arrow_down: click on the `values` column and invoke the `PyTransform` command.
+Fill out the form exactly as you did before (_aside:_ you don't actually need to use the same column name, but it is good practice to be consistent):
+- Enter `language_uri` in the name of the new column.
+- Enter `return languageUri()` in the box for the Python script
 ([larger](images/71-language-uri-column.gif)):
 
 [[images/71-language-uri-column.gif|center|frame|]]
@@ -29,5 +34,4 @@
 ([larger](images/74-language-skos-concept.gif)):
 
 [[images/74-language-skos-concept.gif|center|frame|]]
-
 
