@@ -45,8 +45,9 @@ When we generate RDF we will have RDF triples like the following:
 <thesauri/language/germanlanguage> a crm:E56_Language .
 ```
 
-
-
+The next step is to define the `skos:prefLabel` for our `skos:Concept`
+This is easy. The label is in the values column, so all we need to do is to define a Semantic Type for it.
+:arrow_down: Click on the `values` column, invoke the `Set Semantic Type` command, and fill out the form as follows
 ([larger](images/75-language-skos-preflabel-semantic-type.gif)):
 
 [[images/75-language-skos-preflabel-semantic-type.gif|center|frame|]]
