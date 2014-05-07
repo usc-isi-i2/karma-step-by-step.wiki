@@ -31,9 +31,9 @@ The next step is to map the `language_uri` to SKOS.
 
 [[images/73-language-uri-semantic-type.gif|center|frame|]]
 
-Note that this time we are selecting `skos:Concept` rather than `crm:E56_Language` from the list of classes
+Note that this time we are selecting `skos:Concept` rather than `crm:E56_Language` from the list of classes.
+:arrow_down: Click `Save` to record the new Semantic Type, and your screen should look like this
 ([larger](images/74-language-skos-concept.gif)):
 
 [[images/74-language-skos-concept.gif|center|frame|]]
 
-:arrow_down: Click `Save` to record the new Semantic Type, and your screen should look like this
