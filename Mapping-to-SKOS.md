@@ -44,3 +44,15 @@ When we generate RDF we will have RDF triples like the following:
 <thesauri/language/germanlanguage> a skos:Concept .
 <thesauri/language/germanlanguage> a crm:E56_Language .
 ```
+
+
+
+([larger](images/75-language-skos-preflabel-semantic-type.gif)):
+
+[[images/75-language-skos-preflabel-semantic-type.gif|center|frame|]]
+
+
+([larger](images/76-language-skos-preflabel.gif)):
+
+[[images/76-language-skos-preflabel.gif|center|frame|]]
+
