@@ -16,11 +16,7 @@ Then, fill out the form as follows
 
 [[images/78-language-skos-scheme.gif|center|frame|]]
 
-Our `skos:Concept` now has an `inScheme` link to a `ConceptScheme`
-([larger](images/79-language-add-column.gif)):
-
-[[images/79-language-add-column.gif|center|frame|]]
-
+Our `skos:Concept` now has an `inScheme` link to a `ConceptScheme`.
 But we are not done. 
 Our `ConceptScheme` needs a URI.
 In all the previous cases when we defined URIs, there was a column that we could `PyTransform` into a URI.
@@ -32,6 +28,11 @@ We can add the new column at any level of this hierarchy and it would produce th
 
 We are going to add the new column at the top level so that we only create one cell for it. You will see what I mean.
 :arrow_down: Click on `doc` and select `Add Column` from the menu
+([larger](images/79-language-add-column.gif)):
+
+[[images/79-language-add-column.gif|center|frame|]]
+
+
 ([larger](images/80-language-fill-column.gif)):
 
 [[images/80-language-fill-column.gif|center|frame|]]
