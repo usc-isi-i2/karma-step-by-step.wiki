@@ -51,11 +51,11 @@ We had used URIs such as `thesauri/language/siksikalanguage` for our languages, 
 
 The next step is to map the new `scheme_uri` column to SKOS.
 As always, we do this using `Set Semantic Type`. :arrow_down: Click on `scheme_uri`, select `Set Semantic Type` and fill out the form as follows
-([larger](images/81-language-scheme-semantic-type.gif)):
+([larger](images/82-language-scheme-semantic-type.gif)):
 
-[[images/81-language-scheme-semantic-type.gif|center|frame|]]
+[[images/82-language-scheme-semantic-type.gif|center|frame|]]
 
 
-([larger](images/81-language-scheme-mapped.gif)):
+([larger](images/83-language-scheme-mapped.gif)):
 
-[[images/81-language-scheme-mapped.gif|center|frame|]]
+[[images/83-language-scheme-mapped.gif|center|frame|]]
