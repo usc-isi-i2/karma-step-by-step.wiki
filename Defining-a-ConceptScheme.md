@@ -32,17 +32,25 @@ We are going to add the new column at the top level so that we only create one c
 
 [[images/79-language-add-column.gif|center|frame|]]
 
-
+Karma shows a form where you can specify the name of your column and a default value for filling in all the cells in the new column.
+Fill out the form as follows:
+- Name the column `scheme_uri` (you can use whatever name you want).
+- Specify `thesauri/language` as the default value
 ([larger](images/80-language-fill-column.gif)):
 
 [[images/80-language-fill-column.gif|center|frame|]]
 
+You can use whatever URI you want to identify your Concept Scheme. 
+However, it is good practice to use the URI of the prefix of every Concept in your scheme.
+We had used URIs such as `thesauri/language/siksikalanguage` for our languages, so we are using `thesauri/language` as the URI for the corresponding Concept Scheme.
 
+:arrow_down: Click `Save` to add the new column, and the screen will look like this
 ([larger](images/81-language-scheme-column-added.gif)):
 
 [[images/81-language-scheme-column-added.gif|center|frame|]]
 
-
+The next step is to map the new `scheme_uri` column to SKOS.
+As always, we do this using `Set Semantic Type`. :arrow_down: Click on `scheme_uri`, select `Set Semantic Type` and fill out the form as follows
 ([larger](images/81-language-scheme-mapped.gif)):
 
 [[images/81-language-scheme-mapped.gif|center|frame|]]
@@ -51,4 +59,3 @@ We are going to add the new column at the top level so that we only create one c
 ([larger](images/81-language-scheme-semantic-type.gif)):
 
 [[images/81-language-scheme-semantic-type.gif|center|frame|]]
-
