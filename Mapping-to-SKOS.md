@@ -52,8 +52,12 @@ This is easy. The label is in the values column, so all we need to do is to defi
 
 [[images/75-language-skos-preflabel-semantic-type.gif|center|frame|]]
 
-
+:arrow_down: Click `Save` to record your Semantic Type, and the mapping will now look like this
 ([larger](images/76-language-skos-preflabel.gif)):
 
 [[images/76-language-skos-preflabel.gif|center|frame|]]
+
+Perfect! We have SKOS Concepts with a URI and a `prefLabel`.
+But we are not done.
+It is good practice to organize your SKOS Concepts in a `skos:ConceptScheme`, so we are going to do that next.
 
