@@ -79,7 +79,7 @@ Note that when you select `E22_Man-made_Object` in the `From Class` section, the
 This is always a good indication that you are using the ontology as it was intended.
 Not all ontologies are as well designed as CRM, so often the correct property is in the `All Properties` section.
 
-The mapping for language now looks good: all the classes are connected the way we want 
+When you are done filling out the form, :arrow_down: click `Save` and the for language now looks good: all the classes are connected the way we want 
 ([larger](images/60a-after-information-object-link.gif)):
 
 [[images/60a-after-information-object-link.gif|center|frame|]]
