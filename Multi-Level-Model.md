@@ -38,7 +38,7 @@ def languageUri():
   		return "thesauri/language/"+getValue("values").lower().replace(' ','')
 ```
 We use an `if` statement to test whether the `values` column has a value.
-If it does, then we concatenate `language` with a cleaned-up representation of value of the `values` column.
+If it does, then we concatenate `"thesauri/language/"` with a cleaned-up representation of value of the `values` column.
 We use the `lower` function to convert the text to lowercase, and then use the `replace` function to remove spaces.
 
 _Aside:_ In a production system we would do additional cleanup to remove special characters and consolidate minor variations in spelling.
