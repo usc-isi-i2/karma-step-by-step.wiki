@@ -35,8 +35,16 @@ Karma will create the new dataset, and show a link to it that you can use to dow
 
 [[images/68-json-link.gif|center|frame|]]
 
+:arrow_down: Click on the link to download the file and then save it.
+I saved mine as `language.json` and I put a copy in the `datasets` folder so you can find mine if you misplace yours.
 
+Then, reload the Karma page to obtain a fresh version of Karma and import the `language.json` file we just created
 ([larger](images/69-load-language-json.gif)):
 
 [[images/69-load-language-json.gif|center|frame|]]
 
+_Aside:_ it is not necessary to reload Karma to do the next step. 
+You could have loaded it as a second worksheet in your workspace.
+I am asking you to reload Karma so that we don't get confused about which worksheet we are working on (they both look very similar).
+
+In the next step we are going to map this file to SKOS.
