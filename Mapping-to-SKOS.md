@@ -41,6 +41,6 @@ We just mapped the same URIs to two different classes.
 This is exactly what we want.
 When we generate RDF we will have RDF triples like the following:
 ```
-<thesauri/language/germanlanguage> a <http://www.w3.org/2008/05/skos#Concept> .
-<thesauri/language/germanlanguage> a <http://www.cidoc-crm.org/cidoc-crm/E56_Language> .
+<thesauri/language/germanlanguage> a skos:Concept .
+<thesauri/language/germanlanguage> a crm:E56_Language .
 ```
