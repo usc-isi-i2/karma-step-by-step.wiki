@@ -55,7 +55,13 @@ As always, we do this using `Set Semantic Type`. :arrow_down: Click on `scheme_u
 
 [[images/82-language-scheme-semantic-type.gif|center|frame|]]
 
-
+:arrow_down: Click `Save` to record your Semantic Type, and the screen will look like this
 ([larger](images/83-language-scheme-mapped.gif)):
 
 [[images/83-language-scheme-mapped.gif|center|frame|]]
+
+Now the mapping is complete.
+I will leave it as an exercise to add a new column to record the name of the thesaurus and to map it to `rdfs:label`
+([larger](images/84-language-scheme-with-label.gif)):
+
+[[images/84-language-scheme-with-label.gif|center|frame|]]
