@@ -4,27 +4,34 @@ We are going to add a `skos:ConceptScheme` class to the mapping we have so far, 
 
 [[images/76-language-skos-preflabel.gif|center|frame|]]
 
-
-
-
-
-
-
+The first step is to add an outgoing link from `skos:Concept` to link it with the `skos:ConceptScheme` it belongs to.
+:arrow_down: Click on `skos:Concept` and select `Add Outgoing Link` from the menu.
+Then, fill out the form as follows
 ([larger](images/77-language-skos-scheme-link.gif)):
 
 [[images/77-language-skos-scheme-link.gif|center|frame|]]
 
-
+:arrow_down: Click `Save` to record the new link, and your screen will looks like this
 ([larger](images/78-language-skos-scheme.gif)):
 
 [[images/78-language-skos-scheme.gif|center|frame|]]
 
-
+Our `skos:Concept` now has an `inScheme` link to a `ConceptScheme`
 ([larger](images/79-language-add-column.gif)):
 
 [[images/79-language-add-column.gif|center|frame|]]
 
+But we are not done. 
+Our `ConceptScheme` needs a URI.
+In all the previous cases when we defined URIs, there was a column that we could `PyTransform` into a URI.
+This time there is no such column, so we are going to add one.
 
+Given that we are adding a column, we might as well populate it with the URI we want for the Concept Scheme so that we don't have to do a `PyTransform`.
+Our source is hierarchical, containing a top level `doc`, nested inside it is a `indexedStructured`, and nested inside it is `language` and finally `values`. 
+We can add the new column at any level of this hierarchy and it would produce the same end result.
+
+We are going to add the new column at the top level so that we only create one cell for it. You will see what I mean.
+:arrow_down: Click on `doc` and select `Add Column` from the menu
 ([larger](images/80-language-fill-column.gif)):
 
 [[images/80-language-fill-column.gif|center|frame|]]
@@ -43,5 +50,4 @@ We are going to add a `skos:ConceptScheme` class to the mapping we have so far, 
 ([larger](images/81-language-scheme-semantic-type.gif)):
 
 [[images/81-language-scheme-semantic-type.gif|center|frame|]]
-
 
