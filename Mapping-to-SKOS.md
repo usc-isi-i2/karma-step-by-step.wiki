@@ -20,18 +20,20 @@ Fill out the form exactly as you did before (_aside:_ you don't actually need to
 
 [[images/71-language-uri-column.gif|center|frame|]]
 
-
+After you :arrow_down: click `Save`, the new column appears in your worksheet
 ([larger](images/72-language-uri.gif)):
 
 [[images/72-language-uri.gif|center|frame|]]
 
-
+The next step is to map the `language_uri` to SKOS.
+:arrow_down: Click on the column and invoke the `Set Semantic Type` command and fill out the form as follows
 ([larger](images/73-language-uri-semantic-type.gif)):
 
 [[images/73-language-uri-semantic-type.gif|center|frame|]]
 
-
+Note that this time we are selecting `skos:Concept` rather than `crm:E56_Language` from the list of classes
 ([larger](images/74-language-skos-concept.gif)):
 
 [[images/74-language-skos-concept.gif|center|frame|]]
 
+:arrow_down: Click `Save` to record the new Semantic Type, and your screen should look like this
