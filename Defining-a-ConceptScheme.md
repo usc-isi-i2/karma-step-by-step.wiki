@@ -1,7 +1,8 @@
 A SKOS Concept Scheme is a group of related SKOS Concepts.
+We are going to add a `skos:ConceptScheme` class to the mapping we have so far, which currently looks as follows
+([larger](images/76-language-skos-preflabel.gif)):
 
-
-
+[[images/76-language-skos-preflabel.gif|center|frame|]]
 
 
 
