@@ -34,5 +34,6 @@
 **Mapping Thesauri**
 
 1. [[Simplifying a Dataset]]
-2. [[Creating a New Dataset]]
-3. [[Mapping to SKOS]]
+1. [[Creating a New Dataset]]
+1. [[Mapping to SKOS]]
+1. [[Defining a ConceptScheme]]
