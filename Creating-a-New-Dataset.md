@@ -1,11 +1,17 @@
+We are going to define our language thesaurus in two steps.
+First, we are going to construct a dataset that contains all the languages defined in the original datasets.
+Then, we are going to import the new dataset in Karma and map it to [SKOS](http://www.w3.org/TR/skos-reference/).
 
-
-
+To get started, reload the Karma page in your browser and import the `museum-data.json` file.
+Your screen should look like this
 ([larger](images/64-museum-data-json.gif)):
 
 [[images/64-museum-data-json.gif|center|frame|]]
 
-
+The first step is to create a simplified dataset where we only keep the language column.
+You can do this with the `Organize Columns` command. 
+Hide every column except `language`.
+Your screen should now look like this
 ([larger](images/65-project-language.gif)):
 
 [[images/65-project-language.gif|center|frame|]]
