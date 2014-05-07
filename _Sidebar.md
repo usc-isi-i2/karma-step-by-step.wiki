@@ -35,3 +35,4 @@
 
 1. [[Simplifying a Dataset]]
 2. [[Creating a New Dataset]]
+3. [[Mapping to SKOS]]
