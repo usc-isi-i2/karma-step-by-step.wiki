@@ -1,5 +1,4 @@
-
-
+These are the scripts that we use to run Karma in batch mode to generate all the RDF files for SAAM
 ``` bash
 #!/bin/bash
 
