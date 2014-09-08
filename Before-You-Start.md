@@ -9,13 +9,14 @@ Your home directory should look something like this:
 szeke:karma szekely> pwd
 /Users/szekely/karma
 szeke:karma szekely> ls -1
-Config
 CRF_Models
+Config
 README.md
 UserPrefs
 models
 datasets
 preloaded-ontologies
 python
+rdf
 ```
 Now you have all the files you need to get started with the tutorial.
