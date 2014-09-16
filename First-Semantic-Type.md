@@ -15,7 +15,7 @@ Hopefully, you will get the same dialog as I did, and in mine the first option i
 We want to map the `record_ID` column to the `rdfs:label` of a `crm:E42_Identifier`.
 This means that, for example, the value in the first cell `siris_arc_20944` is the label of an identifier object. So, :arrow_down: click on the first checkbox and and then :arrow_down: click `Save`.
 
-Since this is the first time you are using Karma, most probably it will have no specific suggestions for you. So your screen probably will actually look like below:
+Since this is the first time you are using Karma, most probably it will have no specific suggestions for you. So your screen probably will look like below:
 
 [[images/karmaStep5-Fig3.png|center|frame|General Mapping Options]]
 
