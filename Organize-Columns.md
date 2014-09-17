@@ -44,14 +44,14 @@ To rearrange the columns, drag the columns up and down:
 [[images/38-organize-columns-drag.gif|center|frame|]]
 
 When you release the mouse, the columns appear in the new order
-([larger](images/39-organize-columns-2.gif)):
+([larger](images/39-organize-columns-2.png)):
 
-[[images/39-organize-columns-2.gif|center|frame|]]
+[[images/39-organize-columns-2.png|center|frame|]]
 
 :arrow_down: Click `Save` to apply the changes to your worksheet
-([larger](images/40-e22-model-completed.gif)):
+([larger](images/40-e22-model-completed.png)):
 
-[[images/40-e22-model-completed.gif|center|frame|]]
+[[images/40-e22-model-completed.png|center|frame|]]
 
 Now the display is neatly organized. 
 The next step is to map the `title` column, but before we do that, do `Publish Model` to save our changes.
