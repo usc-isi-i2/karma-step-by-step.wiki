@@ -3,7 +3,7 @@ Karma has features that make it easier to view mappings in the screen, namely :
 - `view model using straight lines`
 - `Organize Columns`
 
-In a previous step of the tutorial, we changed the visualization of the arrows by untoggling `view model using straight lines` feature, because `uri` link landed on top of the `P1_is_identified_by` link, making it difficult to see the sources and targets of the links. Using diagonal lines made it easier to see the source and target of all the links.
+In a previous step of the tutorial, we changed the visualization of the arrows by untoggling `view model using straight lines` feature, because a `uri` link landed on top of the `P1_is_identified_by` link, making it difficult to see the sources and targets of the links. Using diagonal lines made it easier to see the source and target of all the links.
 
 The `Organize Columns` feature is useful to reorder columns to bring related columns close to each other and to hide columns that we don't want to map to the ontology.
 
@@ -20,11 +20,11 @@ Karma displays a window that shows the columns in our data source, organized in 
 Next to each element you will see two icons: and eye, and a `-`.
 
 By clicking on the "-" icons, you will collapse the hierarchy.
-Doing so only has effect in the `Organize Columns` dialog window, and does not collapse the columns in the worksheet. For example, I`ll collapse the hierarchy of all the nested columns that I do not care about right now, namely `title`and `indexedStructure`. The resulting dialog window will be like this : ([larger](images/STLStep2Fig2.png)):
+Doing so only has effect in the `Organize Columns` dialog window: it does not collapse the columns in the worksheet. For example, I'll collapse the hierarchy of all the nested columns that I do not care about right now, namely `title` and `indexedStructure`. The resulting dialog window will be like this : ([larger](images/STLStep3Fig2.png)):
 
-[[images/STLStep2Fig2.png|center|frame|]]
+[[images/STLStep3Fig2.png|center|frame|]]
 
-On the other hand, if you click in the eyes, it will change your model, by removing the corresponding columns. For example, if you want to hide the column `title` in the worksheet, I you have to click in the eye icon next to it. If I do so, and move  my mouse over the thin line just above `indexedStructured`, and Karma shows a tooltip called `Title`.
+On the other hand, if you click in an "eye" icon, it will change your model, by removing the corresponding columns. For example, if you want to hide the column `title` in the worksheet, I you have to click in the "eye" icon next to it. If I do so, and move  my mouse over the thin line just above `indexedStructured`, and Karma shows a tooltip called `Title`.
 This means that the source contains a `Title` column that was hidden.
 :arrow_down: Click on it
 ([larger](images/37-organize-columns-title-2.png)):
@@ -32,9 +32,10 @@ This means that the source contains a `Title` column that was hidden.
 [[images/37-organize-columns-title-2.png|center|frame|]]
 
 The thin line expands to show that there is a `title` column with a nested column called `content`.
-You can hide it again by clicking on the "eye". 
 
-Try it and then make `title` visible again. Notice that "eye" icons on some columns are dimmed, 
+We'll show how this feature can be useful later on in this tutorial. For now, try it and make `title` visible again. 
+
+Notice that "eye" icons on some columns are dimmed, 
 meaning that you cannot hide them: when a column is mapped to the ontology, Karma does not allow you to hide it.
 
 In our display, the lines lines between the classes look messy.
