@@ -2,10 +2,6 @@ In this module we are going to map the `title` column to the ontology and in the
 
 The first thing to know is that Semantic Types are defined for the leaf columns of hierarchical sources.
 In our dataset, titles of the artworks are in the `content` column nested under the `title` column, so you need to :arrow_down: click on the `content` column to invoke the `Set Semantic Type` command.
-Go ahead 
-([larger](images/41-set-semantic-type-menu.png)):
-
-[[images/41-set-semantic-type-menu.png|center|frame|]]
 
 Karma shows the `Set Semantic Type` dialog for the `content` column
 ([larger](images/42-set-semantic-type-1.png)):
