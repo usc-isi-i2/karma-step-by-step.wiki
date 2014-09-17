@@ -1,61 +1,56 @@
-In this module we are going to map the `title` column to the ontology and in the process illustrate additional features of the `Set Semantic Type` command.
+In this module we are going to map the `title` column to the ontology and in the process illustrate additional features of the `Set Semantic Type` command. 
 
 The first thing to know is that Semantic Types are defined for the leaf columns of hierarchical sources.
 In our dataset, titles of the artworks are in the `content` column nested under the `title` column, so you need to :arrow_down: click on the `content` column to invoke the `Set Semantic Type` command.
 Go ahead 
-([larger](images/41-set-semantic-type-menu.gif)):
+([larger](images/41-set-semantic-type-menu.png)):
 
-[[images/41-set-semantic-type-menu.gif|center|frame|]]
+[[images/41-set-semantic-type-menu.png|center|frame|]]
 
 Karma shows the `Set Semantic Type` dialog for the `content` column
 ([larger](images/42-set-semantic-type-1.gif)):
 
 [[images/42-set-semantic-type-1.gif|center|frame|]]
 
-None of the suggestions are correct.
-Our `content` column contains the titles of artworks, and Karma is only suggesting URIs.
-We need to add a new row to the `Semantic Types` list where we can specify a property and a class.
-To do so, :arrow_down: click on `Add Synonym Semantic Type` and in the new row that appears, :arrow_down: click on the `Edit` button.
-
-_Aside:_  `Add Synonym Semantic Type` is not the best name for the command that adds a new row. We will fix this in a future release.
+None of the suggestions are correct. In a previous step we showed you how to modify a property of an existing suggestion. Now we are going to do it differently. :arrow_down: click on `Add Row` and in the new row that appears, and now you can edit by :arrow_down: clicking on the `Edit` button.
  
 Now your dialog should look like this
-([larger](images/43-set-semantic-type-2.gif)):
+([larger](images/43-set-semantic-type-2.png)):
 
-[[images/43-set-semantic-type-2.gif|center|frame|]]
+[[images/43-set-semantic-type-2.png|center|frame|]]
 
 On the left side is a panel to specify a `Property` and on the right is a panel to specify a `Class`.
 Our column is about "title", and I know that there is a class in the CRM ontology for titles, but I don't remember its name.
 I can search for it by typing `title` in the type-in box for `Class`.
 
 :arrow_down: Click in the type-in box for `Class` and start typing `title`. After a few characters, the list filters down and shows `crm:E35_Title`
-([larger](images/44-set-semantic-type-3.gif)):
+([larger](images/44-set-semantic-type-3.png)):
 
-[[images/44-set-semantic-type-3.gif|center|frame|]]
+[[images/44-set-semantic-type-3.png|center|frame|]]
 
 :arrow_down: Click on `crm:E35_Title`
-([larger](images/45-set-semantic-type-4.gif)):
+([larger](images/45-set-semantic-type-4.png)):
 
-[[images/45-set-semantic-type-4.gif|center|frame|]]
+[[images/45-set-semantic-type-4.png|center|frame|]]
 
 The panel below property changes showing the compatible properties.
 We want to use `rdfs:label` as the property.
 :arrow_down: Click in the type-in box for `Property` and start typing `label`
-([larger](images/46a-set-semantic-type-5.gif)):
+([larger](images/46a-set-semantic-type-5.png)):
 
-[[images/46a-set-semantic-type-5.gif|center|frame|]]
+[[images/46a-set-semantic-type-5.png|center|frame|]]
 
 The list quickly filters down and shows the `rdfs:label` property that we want.
 :arrow_down: Click on it
-([larger](images/46b-set-semantic-type-6.gif)):
+([larger](images/46b-set-semantic-type-6.png)):
 
-[[images/46b-set-semantic-type-6.gif|center|frame|]]
+[[images/46b-set-semantic-type-6.png|center|frame|]]
 
 Now the `Set Semantic Type` dialog shows the property and class that we want, namely `rdfs:label` of `crmE35_Title`.
 :arrow_down: Click the `Save` button to record the Semantic Type
-([larger](images/47-title-mapping-1.gif)):
+([larger](images/47-title-mapping-1.png)):
 
-[[images/47-title-mapping-1.gif|center|frame|]]
+[[images/47-title-mapping-1.png|center|frame|]]
 
 `E35_Title` appears in the model, and Karma adds the `P102_has_title` between `E42_Identifier` and our new `E35_Title` class.
 This is not quite correct because the link source should be `E22_Man-Made-_Object`.
