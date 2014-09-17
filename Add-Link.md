@@ -1,5 +1,4 @@
-Karma suggested connecting `E42_Identifier` with `E22_Man-Made_Object` using the `P130_shows_features_of` property.
-We want to replace this property by one that goes **from**  `E22_Man-Made_Object` **to** `E42_Identifier`.
+Karma suggested connecting `E42_Identifier` with `E22_Man-Made_Object` using the `P130_shows_features_of` property. We want to replace this property by `crm:P1_is_identified_by` that goes **from**  `E22_Man-Made_Object` **to** `E42_Identifier`.
 In Karma you do this by adding a new link, and you have two choices:
 
 1. Add an incoming link to `E42_Identifier`.
@@ -7,9 +6,9 @@ In Karma you do this by adding a new link, and you have two choices:
 
 Let's use the second option. 
 :arrow_down: Click on `E22_Man-Made_Object` and select `Add Outgoing Link` 
-([larger](images/29-add-outgoing-link-0-menu.gif)):
+([larger](images/29-add-outgoing-link-0-menu.png)):
 
-[[images/29-add-outgoing-link-0-menu.gif|center|frame|Add Outgoing Link]]
+[[images/29-add-outgoing-link-0-menu.png|center|frame|Add Outgoing Link]]
 
 Karma shows a dialog to specify an outgoing link from `E22_Man-Made_Object`
 ([larger](images/29-add-outgoing-link-1.gif)):
@@ -31,7 +30,7 @@ There are also two panels below `Property`:
 
 1. `Compatible Properties` shows properties whose domain and range are compatible for your choice of source and destination classes. 
 1. `All Properties` shows the list of all properties in the ontology.
-When a property is missing a domain or range declaration it will appear in this list.
+When a property is missing a domain or range declaration, it will appear in this list.
 
 For our dataset, we want the link to go to `E42_Identifier`, so :arrow_down: click on it
 ([larger](images/30-add-outgoing-link-2.gif)):
@@ -56,9 +55,7 @@ After you click `Save`, Karma adds the `crm:P1_is_identified_by` to your model
 
 [[images/32-e22-man-made-object-correct.gif|center|frame|Model with P1_is_identified_by]]
 
-The `E22` class is now at the top because Karma prefers to show the model with the arrows going down.
 The link **you** just added is in blue to indicate that **you added it explicitly**.
-In contrast, the `P130_` link that Karma had added by default was in black.
 Note that after you added your `P1` link, Karma removed the `P130_` link it had added because it is no longer needed to connect the `E22_` and `E42_` classes.
 Karma will never remove blue links automatically because those are the links you added.
 If you want them gone, you have to click on them and delete them.
@@ -70,4 +67,4 @@ These suffixes allow you to add more than one copy of a class to the model.
 For example, if your source had information about an artwork and other artworks related to it you would have `E22_Man-Made_Object1` for the main artwork and `E22_Man-Made_Object2` for the artworks related to it.
 We will see examples of this later.
 
-First, let's take a small detour to fix the layout so that the two arrows from `E22_` don't overlap.
+Let's take a small detour to fix the layout of our model.
