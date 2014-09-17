@@ -29,7 +29,7 @@ After you :arrow_down: click `Save`, your screen should look like this ([larger]
 
 [[images/10-record-identifier-uri-column.png|center|frame|New column for URI for E42_Identifier]]
 
-Notice that we have a new column called `record_identifier_uri` with our URIs. You can move the mouse over them and a tooltip will show the complete value of the cell.
+Notice that we have a new column called `record_identifier_uri` with our URIs. To highlight it is an added color, it is displayed in a different color. You can move the mouse over them and a tooltip will show the complete value of the cell.
 
 Aside: suppose you have no idea how to concatenate strings in Python. Type `python concatenate strings` in Google: the top 3 hits are good tutorials on how to do it. For me, stackoverflow.com always has a good easy to understand answer.
 
