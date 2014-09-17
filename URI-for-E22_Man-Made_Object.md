@@ -3,7 +3,7 @@ In the next steps we will specify that the `record_ID` corresponds to a man-made
 
 There are multiple ways to do this.
 We could first add `crm:E22_Man-Made_Object` to the model and then define a URI for it.
-Here we will do it the other way around, first specify the URI and then adjust the model.
+Here we will do it the other way around: first specify the URI and then adjust the model.
 
 To define the URI, we will use the `Pytransform` command on the `record_URI` column.
 :arrow_down: Click on the heading for the `record_ID` column, and then select the `PyTransform` command
@@ -24,23 +24,29 @@ In a later step you will see how we define the URI for title objects.
 
 :arrow_down: Click `Save` in the `PyTransform` screen to apply the transformation. 
 Your screen will have the new `record_uri` column as the second column
-([larger](images/26-record-uri.gif)):
+([larger](images/26-record-uri.png)):
 
-[[images/26-record-uri.gif|center|frame|record_uri added to the worksheet]]
+[[images/26-record-uri.png|center|frame|record_uri added to the worksheet]]
 
 _Aside:_ on my screen I clicked on the cell in the second row. Karma shows me a box to edit the value, and if the value is too long to view in the cells I would be able to see the whole value in the popup box.
 
 The next step is to map the new `record_uri` column to our ontology.
 To map a column to the ontology we always use the `Set Semantic Type` command, so :arrow_down: click on the `record_uri` column and select `Set Semantic Type`.
 Karma shows the screen to define Semantic Types
-([larger](images/27-uri-of-e22-man-made-object.gif)):
+([larger](images/27-uri-of-e22-man-made-object.png)):
 
-[[images/27-uri-of-e22-man-made-object.gif|center|frame|]]
+[[images/27-uri-of-e22-man-made-object.png|center|frame|]]
 
-The first suggestion is correct, so :arrow_down: click on the checkbox and then :arrow_down: click `Save`
-([larger](images/28-e22-man-made-object-default.gif)):
+Karma is still unable to provide me a correct suggestion, so you can edit one of the available ones. So :arrow_down: click on the checkbox of the first suggestion `uri of crm:E42_Identifier` (or the last one `uri of Class`) and then :arrow_down: click `Edit` to change the class name. You can type part of the class name, say man-made, and Karma will find the right class for you. :arrow_down: click on crm:E22_Man-Made_Object and then :arrow_down: `Save`.
 
-[[images/28-e22-man-made-object-default.gif|center|frame|]]
+[[images/STLStep1Fig4.png|center|frame|]]
+
+
+
+
+#([larger](images/28-e22-man-made-object-default.gif)):
+
+#[[images/28-e22-man-made-object-default.gif|center|frame|]]
 
 The `E22_Man-Made_Object` appears in the model, and Karma automatically connected it to our `E42_Identifier` that we had previously on our model.
 Karma used the `P130_shows_features_of` property in the CRM ontology to connect the two classes.
@@ -48,6 +54,5 @@ Karma used the `P130_shows_features_of` property in the CRM ontology to connect 
 Even though the domain and range of `P130_shows_features_of` is consistent with the two classes you have in the ontology (see [CRM documentation fpr P130](http://www.cidoc-crm.org/html/5.0.4/cidoc-crm.html#P130)), this is not the property that correctly models the information we have in our worksheet.
 
 In the next section we will adjust the model to use the appropriate property.
-
 
 
