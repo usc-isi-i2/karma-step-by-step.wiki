@@ -51,9 +51,9 @@ When you are done experimenting with the type-in box, make sure you select `crm:
 [[images/31-add-outgoing-link-3.gif|center|frame|Add Outgoing Link dialog]]
 
 After you click `Save`, Karma adds the `crm:P1_is_identified_by` to your model
-([larger](images/32-e22-man-made-object-correct.gif)):
+([larger](images/32-e22-man-made-object-correct.png)):
 
-[[images/32-e22-man-made-object-correct.gif|center|frame|Model with P1_is_identified_by]]
+[[images/32-e22-man-made-object-correct.png|center|frame|Model with P1_is_identified_by]]
 
 The link **you** just added is in blue to indicate that **you added it explicitly**.
 Note that after you added your `P1` link, Karma removed the `P130_` link it had added because it is no longer needed to connect the `E22_` and `E42_` classes.
