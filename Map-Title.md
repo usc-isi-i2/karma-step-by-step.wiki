@@ -8,9 +8,9 @@ Go ahead
 [[images/41-set-semantic-type-menu.png|center|frame|]]
 
 Karma shows the `Set Semantic Type` dialog for the `content` column
-([larger](images/42-set-semantic-type-1.gif)):
+([larger](images/42-set-semantic-type-1.png)):
 
-[[images/42-set-semantic-type-1.gif|center|frame|]]
+[[images/42-set-semantic-type-1.png|center|frame|]]
 
 None of the suggestions are correct. In a previous step we showed you how to modify a property of an existing suggestion. Now we are going to do it differently. :arrow_down: click on `Add Row` and in the new row that appears, and now you can edit by :arrow_down: clicking on the `Edit` button.
  
@@ -52,22 +52,21 @@ Now the `Set Semantic Type` dialog shows the property and class that we want, na
 
 [[images/47-title-mapping-1.png|center|frame|]]
 
-`E35_Title` appears in the model, and Karma adds the `P102_has_title` between `E42_Identifier` and our new `E35_Title` class.
-This is not quite correct because the link source should be `E22_Man-Made-_Object`.
-This is easy to fix: :arrow_down: click on the `P102_has_title` link and select `Change From`
+`E35_Title` appears in the model, and Karma adds the `P130_shows_features_of` between `E22_Man-Made-_Object` and our new `E35_Title` class. This is not quite correct because the link should be `P102_has_title`.
+This is easy to fix: :arrow_down: click on the `P130_shows_features_of` link and select `Change link`
 ([larger](images/48-change-from.gif)):
 
 [[images/48-change-from.gif|center|frame|]]
 
-Now :arrow_down: click on `E22_Man-Made-_Object` and the :arrow_down: click `Save` to record the change
-([larger](images/49-change-from-e22.gif)):
+Now :arrow_down: click on `P102_has_title` and the :arrow_down: click `Save` to record the change
+([larger](images/STLStep5Fig9.png)):
 
-[[images/49-change-from-e22.gif|center|frame|]]
+[[images/STLStep5Fig9.png|center|frame|]]
 
 The mapping is now correct
-([larger](images/50-title-mapping-correct.gif)):
+([larger](images/50-title-mapping-correct.png)):
 
-[[images/50-title-mapping-correct.gif|center|frame|]]
+[[images/50-title-mapping-correct.png|center|frame|]]
 
 But we are not finished with "title".
 It is a good idea to assign a URI to every class, so we ought to assign a URI to `E35_Title`.
