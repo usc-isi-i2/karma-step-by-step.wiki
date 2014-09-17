@@ -37,19 +37,26 @@ Karma shows the screen to define Semantic Types
 
 [[images/27-uri-of-e22-man-made-object.png|center|frame|]]
 
-Karma is still unable to provide me a correct suggestion, so you can edit one of the available ones. So :arrow_down: click on the checkbox of the first suggestion `uri of crm:E42_Identifier` (or the last one `uri of Class`) and then :arrow_down: click `Edit` to change the class name. You can type part of the class name, say man-made, and Karma will find the right class for you. :arrow_down: click on crm:E22_Man-Made_Object and then :arrow_down: `Save`.
+Karma is still unable to provide me a correct suggestion, so you can edit one of the available ones. So :arrow_down: click on the checkbox of the first suggestion `uri of crm:E42_Identifier` (or the last one `uri of Class`) and then :arrow_down: click `Edit` to change the class name. You can type part of the class name, say man-made, and Karma will find the right class for you. :arrow_down: click on `crm:E22_Man-Made_Object` and then :arrow_down: `Save`. ([larger](images/STLStep1Fig4.png))
 
 [[images/STLStep1Fig4.png|center|frame|]]
 
+Now the `E22_Man-Made_Object` appears in the model, and it is connected to the `record_uri` column`, as well as to other elements of the model.([larger](images/28-e22-man-made-object-default.png))
 
+[[images/28-e22-man-made-object-default.png|center|frame|]]
 
+As there are some lines crossed, let us change the visualization mode such that you can see clearly all the connections. Karma has an option to display the links using diagonal lines.
+:arrow_down: Click on the worksheet title and deselect `view model using straight lines`
+([larger](images/images/STLStep1Fig6.png)):
 
-#([larger](images/28-e22-man-made-object-default.gif)):
+[[images/STLStep1Fig6.png|center|frame|]]
 
-#[[images/28-e22-man-made-object-default.gif|center|frame|]]
+Now Karma displays the mapping using diagonal lines, making it easier to see the source and target of all the links
+([larger](images/STLStep1Fig7.png)):
 
-The `E22_Man-Made_Object` appears in the model, and Karma automatically connected it to our `E42_Identifier` that we had previously on our model.
-Karma used the `P130_shows_features_of` property in the CRM ontology to connect the two classes.
+[[images/STLStep1Fig7|center|frame|]]and 
+
+Now you can see that in addition to the mapping of `record_uri` as an `uri of crm:E22_Man-Made_Object`, Karma automatically connected the new `crm:E22_Man-Made_Object` to the `E42_Identifier` that we had previously added to our model. Karma used the `P130_shows_features_of` property in the CRM ontology to connect the two classes.
 
 Even though the domain and range of `P130_shows_features_of` is consistent with the two classes you have in the ontology (see [CRM documentation fpr P130](http://www.cidoc-crm.org/html/5.0.4/cidoc-crm.html#P130)), this is not the property that correctly models the information we have in our worksheet.
 
