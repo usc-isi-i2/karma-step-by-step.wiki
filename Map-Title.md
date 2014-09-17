@@ -84,10 +84,7 @@ Your `PyTransform` screen should look like this
 [[images/52-title-uri-column.gif|center|frame|]]
 
 The `record-title-uri` now needs a Semantic Type. 
-:arrow_down: Click on the `record-title-uri` label and select `Set Semantic Type`
-([larger](images/53-title-uri-semantic-type.png)):
-
-[[images/53-title-uri-semantic-type.png|center|frame|]]
+:arrow_down: Click on the `record-title-uri` label and select `Set Semantic Type`.
 
 None of Karma's suggestion is correct, so let's edit the third one (`uri of Class`), where we only need to edit the class name.
 :arrow_down: Click `Edit`, then :arrow_down: click on the type-in box and start typing `title`
