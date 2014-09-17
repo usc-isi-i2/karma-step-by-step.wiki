@@ -24,21 +24,18 @@ Doing so only has effect in the `Organize Columns` dialog window: it does not co
 
 [[images/STLStep3Fig2.png|center|frame|]]
 
-On the other hand, if you click in an "eye" icon, it will change your model, by removing the corresponding columns. For example, if you want to hide the column `title` in the worksheet, I you have to click in the "eye" icon next to it. If I do so, and move  my mouse over the thin line just above `indexedStructured`, and Karma shows a tooltip called `Title`.
-This means that the source contains a `Title` column that was hidden.
+On the other hand, if you click in an "eye" icon, it will change your model, by removing the corresponding columns. For example, if you want to hide the column `title` in the worksheet, I you have to click in the "eye" icon next to it. If I do so, and move  my mouse over the thin line just above `indexedStructured`, and Karma shows a tooltip called `Title`. This means that the source contains a `Title` column that was hidden.
 :arrow_down: Click on it
 ([larger](images/37-organize-columns-title-2.png)):
 
 [[images/37-organize-columns-title-2.png|center|frame|]]
 
-The thin line expands to show that there is a `title` column with a nested column called `content`.
-
-We'll show how this feature can be useful later on in this tutorial. For now, try it and make `title` visible again. 
+We'll show how this feature can be useful later on in this tutorial. For now, try it and make `title` visible again by clicking in the "eye" icon. 
 
 Notice that "eye" icons on some columns are dimmed, 
 meaning that you cannot hide them: when a column is mapped to the ontology, Karma does not allow you to hide it.
 
-In our display, the lines lines between the classes look messy.
+Recall that in our display, the lines between the classes look messy.
 We can fix this by moving the `record_identifier_uri` column ahead of the `record_uri` column.
 To rearrange the columns, drag the columns up and down:
 :arrow_down: drag `record_identifier_uri` above `record_uri`
