@@ -45,16 +45,15 @@ Now the `E22_Man-Made_Object` appears in the model, and it is connected to the `
 
 [[images/28-e22-man-made-object-default.png|center|frame|]]
 
-As there are some lines crossed, let us change the visualization mode such that you can see clearly all the connections. Karma has an option to display the links using diagonal lines.
+As there are some lines superposed, let us change the visualization mode such that you can see clearly all the connections. Karma has an option to display the links using diagonal lines.
 :arrow_down: Click on the worksheet title and deselect `view model using straight lines`
 ([larger](images/images/STLStep1Fig6.png)):
 
 [[images/STLStep1Fig6.png|center|frame|]]
 
-Now Karma displays the mapping using diagonal lines, making it easier to see the source and target of all the links
-([larger](images/STLStep1Fig7.png)):
+Now Karma displays the mapping using diagonal lines, making it easier to see the source and target of all the links ([larger](images/STLStep1Fig7.png)):
 
-[[images/STLStep1Fig7|center|frame|]]and 
+[[images/STLStep1Fig7.png|center|frame|]]
 
 Now you can see that in addition to the mapping of `record_uri` as an `uri of crm:E22_Man-Made_Object`, Karma automatically connected the new `crm:E22_Man-Made_Object` to the `E42_Identifier` that we had previously added to our model. Karma used the `P130_shows_features_of` property in the CRM ontology to connect the two classes.
 
