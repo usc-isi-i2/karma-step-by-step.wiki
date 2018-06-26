@@ -8,31 +8,31 @@ You can restore this mapping by re-loading the Karma page, importing the `museum
 ### PyTransforms
 #### _record_identifier_uri_
 From column: _doc / descriptiveNonRepeating / record_ID_
->``` python
+``` python
 return "object/"+getValue("record_ID")+"/identifier"
 ```
 
 #### _record_uri_
 From column: _doc / descriptiveNonRepeating / record_ID_
->``` python
+``` python
 return "object/"+getValue("record_ID")
 ```
 
 #### _record_title_uri_
 From column: _doc / descriptiveNonRepeating / record_ID_
->``` python
+``` python
 return "object/"+getValue("record_ID")+"/title"
 ```
 
 #### _language_uri_
 From column: _doc / indexedStructured / language / values_
->``` python
+``` python
 return languageUri()
 ```
 
 #### _information_object_uri_
 From column: _doc / descriptiveNonRepeating / record_ID_
->``` python
+``` python
 return informationObjectUri()
 ```
 
