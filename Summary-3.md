@@ -9,7 +9,7 @@ You can restore this mapping by re-loading the Karma page, importing the languag
 ### PyTransforms
 #### _language_uri_
 From column: _doc / indexedStructured / language / values_
->``` python
+``` python
 return languageUri()
 ```
 
