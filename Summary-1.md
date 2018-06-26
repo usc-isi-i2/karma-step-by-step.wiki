@@ -6,35 +6,35 @@ So far we mapped the `Record_ID` and the `title` columns to produce the followin
 We saved the R2RML model in `museum-data-model-3.txt`, which contains the following information (in a machine readable format):
 
 >### PyTransforms
-#### _record_identifier_uri_
-From column: _doc / descriptiveNonRepeating / record_ID_
->``` python
-return "object/"+getValue("record_ID")+"/identifier"
-```
-#### _record_uri_
-From column: _doc / descriptiveNonRepeating / record_ID_
->``` python
-return "object/"+getValue("record_ID")
-```
-#### _record_title_uri_
-From column: _doc / descriptiveNonRepeating / record_ID_
->``` python
-return "object/"+getValue("record_ID")+"/title"
-```
+>>#### _record_identifier_uri_
+>>From column: _doc / descriptiveNonRepeating / record_ID_
+>>``` python
+>>return "object/"+getValue("record_ID")+"/identifier"
+>>```
+>>#### _record_uri_
+>>From column: _doc / descriptiveNonRepeating / record_ID_
+>>``` python
+>>return "object/"+getValue("record_ID")
+>>```
+>>#### _record_title_uri_
+>>From column: _doc / descriptiveNonRepeating / record_ID_
+>>``` python
+>>return "object/"+getValue("record_ID")+"/title"
+>>```
 
 
 >### Semantic Types
-| Column | Property | Class |
-|  ----- | -------- | ----- |
-| _record_identifier_uri_ | `uri` | `crm:E42_Identifier1`|
-| _record_ID_ | `rdfs:label` | `crm:E42_Identifier1`|
-| _record_uri_ | `uri` | `crm:E22_Man-Made_Object1`|
-| _content_ | `rdfs:label` | `crm:E35_Title1`|
-| _record_title_uri_ | `uri` | `crm:E35_Title1`|
+>| Column | Property | Class |
+>|  ----- | -------- | ----- |
+>| _record_identifier_uri_ | `uri` | `crm:E42_Identifier1`|
+>| _record_ID_ | `rdfs:label` | `crm:E42_Identifier1`|
+>| _record_uri_ | `uri` | `crm:E22_Man-Made_Object1`|
+>| _content_ | `rdfs:label` | `crm:E35_Title1`|
+>| _record_title_uri_ | `uri` | `crm:E35_Title1`|
 
 
 >### Links
-| From | Property | To |
-|  --- | -------- | ---|
-| `crm:E22_Man-Made_Object1` | `crm:P102_has_title` | `crm:E35_Title1`|
-| `crm:E22_Man-Made_Object1` | `crm:P1_is_identified_by` | `crm:E42_Identifier1`|
+>| From | Property | To |
+>|  --- | -------- | ---|
+>| `crm:E22_Man-Made_Object1` | `crm:P102_has_title` | `crm:E35_Title1`|
+>| `crm:E22_Man-Made_Object1` | `crm:P1_is_identified_by` | `crm:E42_Identifier1`|
